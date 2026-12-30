@@ -15,6 +15,6 @@
 
 No software purchase is required for this course.
 
-**Equipment:** a laptop or desktop computer (phones and tablets will not work for coding), a reliable internet connection, and headphones for the sound labs. You also need Zoom for online meetings, and a phone that can run Polycam for the scanning lab. If your phone can't scan, you can pair up. The [Materials page](/uic/art151/materials/) has more detail on computers and cameras.
+**Equipment:** a laptop or desktop computer (phones and tablets will not work for coding), a webcam, a reliable internet connection, and headphones for the sound labs. You also need Zoom for online meetings, where your camera must be on, and a phone that can run Polycam for the scanning lab. If your phone can't scan, you can pair up. The [Materials page](/uic/art151/materials/) has more detail on computers and other equipment.
 
 Every tutorial is recorded and posted to Canvas.

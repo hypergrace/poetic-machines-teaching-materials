@@ -25,7 +25,7 @@ computer:
       - You can’t code on a mobile phone or tablet, so that won’t be a substitution. Since you will need to be able to screen share, it’s recommended to Zoom from the same device you’re using to code.
   - name: webcam
     children: 
-      - you need a webcam if your computer is not equipped with one. 
+      - a webcam is required. You need to get one if your computer is not equipped with one. 
   - name: external monitor
     children:
       - it will be extremely beneficial for you to have an external monitor for online learning. 
@@ -38,5 +38,5 @@ computer:
   - name: Zoom software
     children:
       - up-to-date zoom client
-      - camera on is not required and will not be enforced in class. If you plan to not use a camera for any portion of class, I kindly invite you to include a fun or engaging photo profile photo :)
+      - your camera must be on for the duration of class, with your face visible. You can use a virtual background.
 ---
