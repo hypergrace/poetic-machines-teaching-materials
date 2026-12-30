@@ -22,11 +22,11 @@ let dh = 200;
 // runs before setup!
 function preload() {
   // gets the image ready for p5
-  spritesheet = loadImage("/assets/p5Img/rainguy/spritesheet.png");
-  landscape = loadImage("/assets/p5Img/rainguy/landscape.jpg");
-  speech = loadImage("/assets/p5Img/rainguy/speechBubble.png");
-  rain = loadImage("/assets/p5Img/rainguy/rain.png");
-  rainSound = loadSound("/assets/p5Img/rainguy/rain.mp3");
+  spritesheet = loadImage("/assets/p5img/rainguy/spritesheet.png");
+  landscape = loadImage("/assets/p5img/rainguy/landscape.jpg");
+  speech = loadImage("/assets/p5img/rainguy/speechBubble.png");
+  rain = loadImage("/assets/p5img/rainguy/rain.png");
+  rainSound = loadSound("/assets/p5img/rainguy/rain.mp3");
 }
 
 function setup() {
