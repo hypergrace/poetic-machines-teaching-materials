@@ -45,6 +45,47 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-arduino.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    
+<style>
+  .row table { width: 100%; margin: 1em 0; }
+  .row table th, .row table td { padding: 0.5em; border: 1px solid #dee2e6; vertical-align: top; }
+  html.in-canvas #sidebar,
+  html.in-canvas #mobile-nav-toggle { display: none !important; }
+  html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
+  html.in-canvas .row > .col-sm-6:only-of-type,
+  html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  @media (max-width: 767px) {
+    html.in-canvas .row > .col-sm-6 { width: 100%; }
+  }
+</style>
+<script>
+  (function () {
+    if (window.self === window.top) return;
+    document.documentElement.classList.add("in-canvas");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        if (a.host !== location.host || /\.pdf$/i.test(a.pathname)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    });
+
+    var last = 0;
+    function sendHeight() {
+      var height = Math.max(600, Math.ceil(document.body.getBoundingClientRect().height) + 40);
+      if (Math.abs(height - last) < 10) return;
+      last = height;
+      window.parent.postMessage({ subject: "lti.frameResize", height: height }, "*");
+    }
+    window.addEventListener("load", function () {
+      sendHeight();
+      if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+    });
+  })();
+</script>
+
   </head>
 
     <body>
@@ -81,26 +122,16 @@
               
                
               
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
 
               <li class="mb-1">
-                <a href="/uic/art151/schedule/">
+                <a href="/uic/art151/computational-dialogues/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Schedule
+                 Computational Dialogues
             
              
                  
@@ -115,6 +146,87 @@
                
               
                
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/lectures/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Lectures
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
                
               
@@ -141,39 +253,14 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/presentation/">
+                <a href="/uic/art151/schedule/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Group Presentation
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
+                 Schedule
             
              
                  
@@ -183,6 +270,29 @@
               
               
               
+              
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -298,7 +408,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 6 : Project 1: Generative Drawing Machine
+                    Week 6 : Project 1: Drawing Machine, Installed
             
              
                  
@@ -317,7 +427,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 7 : Interactivity and Conditionals
+                    Week 7 : Animation Loops
             
              
                  
@@ -336,7 +446,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 8 : Transformations and Media
+                    Week 8 : Transformations
             
              
                  
@@ -355,7 +465,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 9 : Motion, Animation, Incrementation
+                    Week 9 : Media
             
              
                  
@@ -374,7 +484,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 10 : Work Week, Presentation + Project 2
+                    Week 10 : Interactivity and Conditionals
             
              
                  
@@ -393,7 +503,26 @@
                     aria-expanded="false"
                   >
                 
-                    Week 11 : Project 2: Animated Tableaus
+                    Week 11 : Project 2: Animated Tableau in Space
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/12/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                    Week 12 : Sound and Music
             
              
                  
@@ -412,7 +541,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 13 : Arrays
+                    Week 13 : Bodies in Virtual Space
             
              
                  
@@ -431,30 +560,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 14 : Project 3 Prep
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/12/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                    Week 12 : Objects
+                    Week 14 : Project 3 Draft
             
              
                  
@@ -473,19 +579,13 @@
                     aria-expanded="false"
                   >
                 
-                    Week 15 : Project 3 - New Art City
+                    Week 15 : Project 3: Immersive World
             
              
                  
                   </button>
                 </a>
               </li>
-              
-               
-              
-               
-              
-               
               
               
             
@@ -495,128 +595,73 @@
       
         
 <div class="col-sm-6">
-  <h1>schedule</h1>
-   
+<h1>schedule</h1>
+<p>Each week lists Tuesday // Thursday. Exact due dates are in Canvas.</p>
 
-  <h4>Week 1</h4>
+<h4>Week 1</h4>
+<p>Asynchronous. Syllabus and p5.js setup // AI ethics module</p>
 
+<h4>Week 2</h4>
+<p>Lecture 1: Rules before computers. Coordinates, shape, color // Self-portrait studio</p>
+
+<h4>Week 3</h4>
+<p>Lecture 2: Generative art now. Variables and for loops // New Art City lab 1</p>
+
+<h4>Week 4</h4>
+<p>Nested loops and random() // New Art City lab 2</p>
+
+<h4>Week 5</h4>
+<p>Randomness as a choice: noise(), seeds, if/else // Project 1 work session and draft feedback</p>
+
+<h4>Week 6</h4>
+<p>Project 1 critique // Project 1 critique. Lecture 3: Who is the author?</p>
+
+<h4>Week 7</h4>
+<p>Animation loops // Polycam lab</p>
+
+<h4>Week 8</h4>
+<p>Transformations // saveGif() and moving images in New Art City</p>
+
+<h4>Week 9</h4>
+<p>Media: images, tint(), filter() // Sprite animation</p>
+
+<h4>Week 10</h4>
+<p>Lecture 4: Games and simulation. Interactivity // Project 2 work session and draft feedback</p>
+
+<h4>Week 11</h4>
+<p>(after spring break) Project 2 work day // Project 2 due and critique</p>
+
+<h4>Week 12</h4>
+<p>Project 2 critique. Introduce Project 3 // Lecture 5: Sound and music. Audacity lab 1</p>
+
+<h4>Week 13</h4>
+<p>Lecture 6: Bodies in virtual space // Audacity lab 2</p>
+
+<h4>Week 14</h4>
+<p>Project 3 work time and check-ins. Draft due // Test walk and feedback</p>
+
+<h4>Week 15</h4>
+<p>Project 3 due and critique // Project 3 critique and joint opening</p>
+
+
+
+
+<h3>Important Dates</h3>
+<ul class="list-group">
   
-
-  <p>Intro to coding, intro to p5.js</p>
-
-   
-
-  <h4>Week 2</h4>
-
+  <li class="list-group-item">January 11, M Instruction begins.</li>
   
-
-  <p>Drawing to the HTML Canvas, Coordinates, Shape, Color</p>
-
-   
-
-  <h4>Week 3</h4>
-
+  <li class="list-group-item">January 18, M Martin Luther King Jr. Day. No classes.</li>
   
-
-  <p>Variables and For Loops</p>
-
-   
-
-  <h4>Week 4</h4>
-
+  <li class="list-group-item">January 22, F Last day to add or drop.</li>
   
-
-  <p>Interactivity and Conditional Statements</p>
-
-   
-
-  <h4>Week 5</h4>
-
+  <li class="list-group-item">March 22-26, M-F Spring vacation. No classes.</li>
   
-
-  <p>Project 1 Prep - Assign Group Presentations Groups</p>
-
-   
-
-  <h4>Week 6</h4>
-
+  <li class="list-group-item">April 30, F Instruction ends.</li>
   
-
-  <p>Project 1 Presentations &amp; Critiques</p>
-
-   
-
-  <h4>Week 7</h4>
-
+  <li class="list-group-item">May 3-7, M-F Final examinations.</li>
   
-
-  <p>Group Project Prep</p>
-
-   
-
-  <h4>Week 8</h4>
-
-  
-
-  <p>Group Project presentations &amp; Transformations and Movement in Animation</p>
-
-   
-
-  <h4>Week 9</h4>
-
-  
-
-  <p>Functions</p>
-
-   
-
-  <h4>Week 10</h4>
-
-  
-
-  <p>Project 2 Prep</p>
-
-   
-
-  <h4>Week 11</h4>
-
-  
-
-  <p>Project 2 Presentations &amp; Critique</p>
-
-   
-
-  <h4>Week 12</h4>
-
-  
-
-  <p>Performing visuals intro, MIDI controller</p>
-
-   
-
-  <h4>Week 13</h4>
-
-  
-
-  <p>Arrays and Objects</p>
-
-   
-
-  <h4>Week 14</h4>
-
-  
-
-  <p>Project 3 work time / meetings</p>
-
-   
-
-  <h4>Week 15</h4>
-
-  
-
-  <p>Final Project Presentations</p>
-
-  
+</ul>
 </div>
 
       

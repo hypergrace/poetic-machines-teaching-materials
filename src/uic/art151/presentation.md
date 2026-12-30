@@ -1,6 +1,7 @@
 ---
 weekNum: 0
 title: Group Presentation
+draft: true
 layout: presentation.njk
 area: art and technology studies
 topics:

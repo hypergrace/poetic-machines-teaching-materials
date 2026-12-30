@@ -45,6 +45,47 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-arduino.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    
+<style>
+  .row table { width: 100%; margin: 1em 0; }
+  .row table th, .row table td { padding: 0.5em; border: 1px solid #dee2e6; vertical-align: top; }
+  html.in-canvas #sidebar,
+  html.in-canvas #mobile-nav-toggle { display: none !important; }
+  html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
+  html.in-canvas .row > .col-sm-6:only-of-type,
+  html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  @media (max-width: 767px) {
+    html.in-canvas .row > .col-sm-6 { width: 100%; }
+  }
+</style>
+<script>
+  (function () {
+    if (window.self === window.top) return;
+    document.documentElement.classList.add("in-canvas");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        if (a.host !== location.host || /\.pdf$/i.test(a.pathname)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    });
+
+    var last = 0;
+    function sendHeight() {
+      var height = Math.max(600, Math.ceil(document.body.getBoundingClientRect().height) + 40);
+      if (Math.abs(height - last) < 10) return;
+      last = height;
+      window.parent.postMessage({ subject: "lti.frameResize", height: height }, "*");
+    }
+    window.addEventListener("load", function () {
+      sendHeight();
+      if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+    });
+  })();
+</script>
+
   </head>
 
     <body>
@@ -81,26 +122,16 @@
               
                
               
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
 
               <li class="mb-1">
-                <a href="/uic/art151/schedule/">
+                <a href="/uic/art151/computational-dialogues/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Schedule
+                 Computational Dialogues
             
              
                  
@@ -115,6 +146,87 @@
                
               
                
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/lectures/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Lectures
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
                
               
@@ -141,39 +253,14 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/presentation/">
+                <a href="/uic/art151/schedule/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Group Presentation
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
+                 Schedule
             
              
                  
@@ -183,6 +270,29 @@
               
               
               
+              
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -298,7 +408,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 6 : Project 1: Generative Drawing Machine
+                    Week 6 : Project 1: Drawing Machine, Installed
             
              
                  
@@ -317,7 +427,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 7 : Interactivity and Conditionals
+                    Week 7 : Animation Loops
             
              
                  
@@ -336,7 +446,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 8 : Transformations and Media
+                    Week 8 : Transformations
             
              
                  
@@ -355,7 +465,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 9 : Motion, Animation, Incrementation
+                    Week 9 : Media
             
              
                  
@@ -374,7 +484,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 10 : Work Week, Presentation + Project 2
+                    Week 10 : Interactivity and Conditionals
             
              
                  
@@ -393,7 +503,26 @@
                     aria-expanded="false"
                   >
                 
-                    Week 11 : Project 2: Animated Tableaus
+                    Week 11 : Project 2: Animated Tableau in Space
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/12/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                    Week 12 : Sound and Music
             
              
                  
@@ -412,7 +541,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 13 : Arrays
+                    Week 13 : Bodies in Virtual Space
             
              
                  
@@ -431,30 +560,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 14 : Project 3 Prep
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/12/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                    Week 12 : Objects
+                    Week 14 : Project 3 Draft
             
              
                  
@@ -473,19 +579,13 @@
                     aria-expanded="false"
                   >
                 
-                    Week 15 : Project 3 - New Art City
+                    Week 15 : Project 3: Immersive World
             
              
                  
                   </button>
                 </a>
               </li>
-              
-               
-              
-               
-              
-               
               
               
             
@@ -524,24 +624,6 @@
 
         
 
-    <a href="https://p5js.org/reference/p5/degreeMode">
-      <li class="list-group-item">degreeMode</li>
-    </a>
-
-        
-
-    <a href="https://p5js.org/reference/p5/rectMode">
-      <li class="list-group-item">rectMode</li>
-    </a>
-
-        
-
-    <a href="https://p5js.org/reference/p5/ellipseMode">
-      <li class="list-group-item">ellipseMode</li>
-    </a>
-
-        
-
     <a href="https://p5js.org/reference/p5/push">
       <li class="list-group-item">push</li>
     </a>
@@ -554,26 +636,20 @@
 
         
 
-    <a href="https://p5js.org/reference/p5/image">
-      <li class="list-group-item">image</li>
+    <a href="https://p5js.org/reference/p5/angleMode">
+      <li class="list-group-item">angleMode</li>
     </a>
 
         
 
-    <a href="https://p5js.org/reference/p5/loadImage">
-      <li class="list-group-item">loadImage</li>
+    <a href="https://p5js.org/reference/p5/rectMode">
+      <li class="list-group-item">rectMode</li>
     </a>
 
         
 
-    <a href="https://p5js.org/reference/p5/filter">
-      <li class="list-group-item">filter</li>
-    </a>
-
-        
-
-    <a href="https://p5js.org/reference/p5/tint">
-      <li class="list-group-item">tint</li>
+    <a href="https://p5js.org/reference/p5/saveGif">
+      <li class="list-group-item">saveGif</li>
     </a>
 
      
@@ -589,9 +665,33 @@
 <div class="col-sm-6 order-2">
 
 <div class = "card">
-<h1>Transformations and Media</h1>
+<h1>Transformations</h1>
 
 
+<p>So far we have moved shapes by changing their coordinates. With transformations we move the paper instead.</p>
+<ul>
+<li><code>translate(x, y)</code> moves the origin, the point where x and y are both 0.</li>
+<li><code>rotate(angle)</code> turns the canvas around the origin.</li>
+<li><code>scale(amount)</code> makes everything drawn after it bigger or smaller.</li>
+<li><code>push()</code> saves the current state of the canvas, and <code>pop()</code> brings it back.</li>
+</ul>
+<p>Transformations add up, so the order matters. To spin a shape around its own center, first <code>translate()</code> to where you want it, then <code>rotate()</code>, then draw it at <code>0, 0</code>.</p>
+<br>
+<div class="card" style="margin:2em 0;padding:2em;background:#f8f9fa;border:2px solid #dee2e6;">
+  <div style="font-size:1.5em;text-align:center;line-height:1.6;">
+    <p>Every push() needs a pop(). Put everything that moves together between them.</p>
+  </div>
+</div>
+<br>
+<h2>Moving images in New Art City</h2>
+<p>Live p5.js sketches don't run inside New Art City, so on Thursday we turn a sketch into a loop.</p>
+<ol>
+<li>Work out how long your animation takes to repeat.</li>
+<li>Add a function that calls <code>saveGif(&quot;loop.gif&quot;, 4)</code> when you press a key. The number is the length in seconds.</li>
+<li>Upload the GIF to your room. New Art City turns it into video.</li>
+<li>Hang it as an image, then try it as a texture on a 3D form.</li>
+<li>Watch the point where it starts over. Can you see the jump?</li>
+</ol>
 
 
 </div>
@@ -601,17 +701,13 @@
   <h2>Homework</h2>
 
    
-  <h3>Coding Sketch: Transformations and Media</h3>
+  <h3>Assignment: Transformations</h3>
   
-  <p>Use at least one image</p>
+  <p>Make an animated sketch that uses translate(), rotate() and scale(). Use push() and pop() so that at least two things move independently.</p>
   
-  <p>upload them to p5</p>
+  <p>Bring in an animation loop from last week to drive one of the transformations.</p>
   
-  <p>use at least one transformation</p>
-  
-  <p>use at least one tint or filter</p>
-  
-  <p>animate your images using changing variables</p>
+  <p>Post it to this week&#39;s Canvas discussion with your group number, your p5.js link, a screenshot and one sentence about a choice you made.</p>
        
 
   <h3>Readings</h3>
@@ -630,7 +726,7 @@
             <div class="card-body">
               <h5 class="card-title">Make: Getting Started with p5*js</h5>
               <p class="card-text">
-                Chapters 6 + 7
+                Chapter 6
               </p>
               <p class="card-text">by Lauren McCarthy, Casey Reas, Ben Fry </p>
               
@@ -657,7 +753,7 @@
 
     <div class="p5-block" style="margin-bottom:2em;">
       <button onclick="toggleP5View('p5-iframe-0', 'p5-code-0')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-0" src="/iframes/src-scripts-introp5-8-1-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
+      <iframe id="p5-iframe-0" src="/iframes/src-scripts-art151-transformations-1-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
       <pre id="p5-code-0" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let w = 50;
 let a = 0;
 
@@ -694,226 +790,8 @@ function draw() {
   
     <div class="p5-block" style="margin-bottom:2em;">
       <button onclick="toggleP5View('p5-iframe-1', 'p5-code-1')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-1" src="/iframes/src-scripts-introp5-8-10-iframe.html" width="800" height="800" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-1" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let img;
-
-let a=0;//angle of rotation
-let rSpeed = 0.1;//speed of rotation
-
-
-let scaleFactor = 1;
-
-
-function preload(){
- img = loadImage("/assets/p5img/pixelart.png");
-}
-
-function setup() {
-  createCanvas(800, 800);
- 
-  imageMode(CENTER); // do the same thing for images! 
-  noStroke()
-
-
-
-
-}
-
-function draw() {
-  background(10);
-  
-  translate(mouseX,mouseY);
-  rotate(a);
-  scale(scaleFactor);
-  a+=rSpeed;
-  image(img,0,0);
-  
-  
-  if(mouseIsPressed){
-    scaleFactor+=0.03;
-    rSpeed+=0.001;
-  }
-  else {
-    scaleFactor-=0.03;
-    rSpeed-= 0.001;
-    if (scaleFactor &lt; 1){
-      scaleFactor = 1;
-    }
-    if (rSpeed&lt; 0.1){
-      rSpeed = 0.1;
-    }
-    
-  }
-  
-  
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-2', 'p5-code-2')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-2" src="/iframes/src-scripts-introp5-8-11-iframe.html" width="800" height="800" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-2" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let img;
-
-let a=0;//angle of rotation
-let rSpeed = 0.1;//speed of rotation
-
-
-let x = 400;
-let xSpeed = 1;
-let xDir = 1; // SWITCH! either 1 or -1;
-let y = 200;
-
-let scaleFactor = 2;
-
-let shuteWidth = 400;
-let shuteX = 200;
-
-function preload(){
- img = loadImage("/assets/p5img/pixelart.png");
-}
-
-function setup() {
-  createCanvas(800, 800);
- 
-  imageMode(CENTER); // do the same thing for images! 
-  noStroke();
-}
-
-function draw() {
-  background(10);
-  fill("blue");
-  rect(200,0,width/2,height);
-  translate(x,y);
-  rotate(a);
-  scale(scaleFactor);
-  a+=rSpeed * xDir;
-  image(img,0,0);
-  
-  
-  x+=xSpeed*xDir;
-  scaleFactor+=0.03;
-  if (x&gt;=shuteX+shuteWidth-img.width*scaleFactor/2 || x&lt;=shuteX + img.width*scaleFactor/2){
-    xDir *= -1;
-      x+=xSpeed*xDir;
-  }
-  
-  y+=5;
-  
-  if (y &gt;= height +img.height*scaleFactor/2){
-    y = -img.height*scaleFactor/2;
-    scaleFactor = 1;
-    x = width/2;
-  }
-
-  
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-3', 'p5-code-3')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-3" src="/iframes/src-scripts-introp5-8-12-iframe.html" width="532" height="360" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-3" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let spritesheet; // declare image variable globally
-let landscape; // variable for bg image
-let rain;
-
-let rainSound; // rainsound 
-let speech; 
-
-// source image variables -- spritesheet! where are we in the spritesheet!
-let sw = 32;
-let sh = 32;
-
-let sx = 0;
-let sy = 0;
-
-// destination variables -- where does the spritesheet go in the canvas??
-
-let dx = 0; // canvas position
-let dy = 0; // canvas y pos
-let dw = 200; // width is the diameter, radius is diameter / 2
-let dh = 200;
-
-// runs before setup!
-function preload() {
-  // gets the image ready for p5
-  spritesheet = loadImage("/assets/p5Img/rainguy/spritesheet.png");
-  landscape = loadImage("/assets/p5Img/rainguy/landscape.jpg");
-  speech = loadImage("/assets/p5Img/rainguy/speechBubble.png");
-  rain = loadImage("/assets/p5Img/rainguy/rain.png");
-  rainSound = loadSound("/assets/p5Img/rainguy/rain.mp3");
-}
-
-function setup() {
-  createCanvas(532, 360);
- // frameRate(1);
-  imageMode(CENTER); // interpret x and y coordinates as the center of the image
-  dx = width / 2;
-  dy = height / 2;
-}
-
-function draw() {
-  
-  
-  
-  image(landscape, width / 2, height / 2);
-  textFont("Brush Script MT")
-  textSize(100);
-  
-  
-  // animation loop
-  // % modulo -- similar to divide, but it gives you the remainder 
-  if (frameCount % 33 == 0)
-  sx += sw; // only advance the animation every 33 frames
-  if (sx &gt;= sw * 4) {
-    sx = 0;
-  }
-
-  // interactivity
-
-  let d = dist(mouseX, mouseY, dx, dy);
-  let hover = d &lt; dw / 2;
-
-  if (hover && mouseIsPressed) {
-    // sad mode
-    sy = sw; // adjust to the second row = 32 pixels
-    image(spritesheet, dx, dy, dw, dh, sx, sy, sw, sh);
-  
-    image(speech,dx+150,dy-100,200,200);
-  
-    push();
-    translate(dx+90,dy-100);
-    rotate(-0.2);
-    text("booo",0,0);  
-    pop();
-    
-      image(rain, width / 2, height / 2);
-    
-    if(rainSound.isPlaying() == false){
-       rainSound.play(); //start playback
-    
-    }
-   
-    dx = mouseX;
-    dy = mouseY;
-  }
-  //happy mode
-  else {
-    image(spritesheet, dx, dy, dw, dh, sx, sy, sw, sh);
-    sy = 0;
-    rainSound.stop(); // stop the playback
-  }
-
-  //drawing
-
-  // image(img, dx, dy, dWidth, dHeight, sx, sy, [sWidth], [sHeight], [fit], [xAlign], [yAlign])
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-4', 'p5-code-4')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-4" src="/iframes/src-scripts-introp5-8-2-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-4" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let w = 50;
+      <iframe id="p5-iframe-1" src="/iframes/src-scripts-art151-transformations-2-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
+      <pre id="p5-code-1" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let w = 50;
 let aD = 0; // difference in angles between each shape
 let aToggle = 1; // toggle which is either 1 or -1
 
@@ -949,9 +827,9 @@ function draw() {
     </div>
   
     <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-5', 'p5-code-5')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-5" src="/iframes/src-scripts-introp5-8-3-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-5" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let w = 50;
+      <button onclick="toggleP5View('p5-iframe-2', 'p5-code-2')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
+      <iframe id="p5-iframe-2" src="/iframes/src-scripts-art151-transformations-3-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
+      <pre id="p5-code-2" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let w = 50;
 let aD = 0; // difference in angles between each shape
 let aToggle = 1; // toggle which is either 1 or -1
 
@@ -1004,182 +882,9 @@ function draw() {
     </div>
   
     <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-6', 'p5-code-6')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-6" src="/iframes/src-scripts-introp5-8-4-iframe.html" width="640" height="480" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-6" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">// note, I have to comment out filters because of a bug in how my website converts them to be displayed.
-// also note that the image locations are different from how they will look when you upload them to the p5 editor for the same reasons.
-
-let img1, img2, img3, img4;
-
-let s = 1; //scalar factor for currentImage1
-
-// opacity of our second image
-let a = 50;
-
-// the threshold of our posterize
-let t = 0.0;
-
-let s2 = 2; // scalar factor for currentImage2
-
-// carousel state
-let state = 0; // state is either 0 or 1;
-let counter1 = 0;
-let counter2 = 0;
-
-let ang = 0;
-
-let currentImage1, currentImage2;
-
-function preload() {
-  img1 = loadImage("/assets/p5img/texture1.jpeg");
-  img2 = loadImage("/assets/p5img/texture2.jpeg");
-  img3 = loadImage("/assets/p5img/texture3.jpeg");
-  img4 = loadImage("/assets/p5img/texture4.jpeg");
-}
-
-function setup() {
-  createCanvas(640, 480);
-  imageMode(CENTER);
-  // set current images
-  currentImage1 = img1;
-  currentImage2 = img2;
-}
-
-function draw() {
-  // drawing operations
-  background(0);
-  translate(width / 2, height / 2);
-  ang += 0.001;
-  push();
-  scale(s);
-  rotate(ang);
-
-  tint(0, 255, 0, 126);
-  image(currentImage1, 0, 0, img1.width, img1.height);
-  //  filter(THRESHOLD, t); // range between 0 and 1
-  // filter(INVERT);
-  // filter(BLUR);
-
-  pop();
-  push();
-  scale(s2);
-  tint(0, 255, 0, a); // r,g,b,a
-  image(currentImage2, 0, 0, img1.width, img1.height);
-  //filter(BLUR);
-  //filter(BLUR);
-
-  pop();
-
-  // logic counter animations operations
-  a += 0.125;
-  t += 0.0001;
-  s += 0.0005;
-  s2 -= 0.0005;
-
-  //currentImage1 counter
-  counter1++;
-  if (counter1 &gt; 1000) {
-    s = 1; // reset scale of currentImage1
-    counter1 = 0;
-    a = 50;
-    t = 0.0;
-    if (currentImage1 == img1) {
-      currentImage1 = img3;
-    } else {
-      currentImage1 = img1;
-    }
-
-    // cuurentImage2
-    counter2++;
-
-    if (counter2 &gt; 1500) {
-      s2 = 2;
-      counter2 = 0;
-      if (currentImage2 == img2) {
-        currentImage2 = img4;
-      } else {
-        currentImage2 = img2;
-      }
-    }
-  }
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-7', 'p5-code-7')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-7" src="/iframes/src-scripts-introp5-8-5-iframe.html" width="640" height="480" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-7" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">// note, I have to comment out filters because of a bug in how my website converts them to be displayed.
-// also note that the image locations are different from how they will look when you upload them to the p5 editor for the same reasons.
-let img1, img2, img3, img4;
-
-let a = 0;
-let r = 0;
-let dir = 1;
-
-function preload() {
-  img1 = loadImage("/assets/p5img/texture1.jpeg");
-  img2 = loadImage("/assets/p5img/texture2.jpeg");
-  img3 = loadImage("/assets/p5img/texture3.jpeg");
-  img4 = loadImage("/assets/p5img/texture4.jpeg");
-}
-function setup() {
-  createCanvas(640, 480);
-  imageMode(CENTER);
-  angleMode(DEGREES);
-}
-
-function draw() {
-  a += 1;
-  r += 0.5 * dir;
-  if (r &gt; width / 2 || r &lt; 0) {
-    dir *= -1;
-  }
-  x = width / 2 + sin(a) * r;
-  y = height / 2 + cos(a) * r;
-
-  background(220);
-  translate(width / 2, height / 2);
-  push(); // start a drawing state
-  rotate(90);
-  let img2a = map(x, 0, width, 0, 127);
-
-  tint(255, 0, 127, img2a);
-
-  image(img2, 0, 0);
-  pop(); // forgets everything after push
-
-  let img1a = map(x, width, 0, 0, 127);
-  tint(255, 0, 0, img1a);
-  image(img1, 0, 0);
-
-  let img3a = map(y, 0, height, 0, 127);
-  tint(255, 0, 120, img3a);
-  image(img3, 0, 0);
-
-  let img4a = map(y, height, 0, 0, 127);
-  tint(127, 0, 120, img4a);
-  image(img4, 0, 0, width, height);
-  //filter(BLUR);
-  //filter(POSTERIZE, 4);
-  //filter(BLUR);
-
-  //   //filter(THRESHOLD, 0.5);
-  //   filter(BLUR);
-
-  //   //  filter(INVERT);
-
-  //   fill(0, 0, 255);
-  //   noStroke();
-  //   circle(x, y, 3);
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-8', 'p5-code-8')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-8" src="/iframes/src-scripts-introp5-8-6-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-8" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let a = 0; // the angle of rotation for shape one
+      <button onclick="toggleP5View('p5-iframe-3', 'p5-code-3')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
+      <iframe id="p5-iframe-3" src="/iframes/src-scripts-art151-transformations-6-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
+      <pre id="p5-code-3" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let a = 0; // the angle of rotation for shape one
 let rSpeed = 0.02; // the speed of rotation
 let w = 75; // square width
 
@@ -1234,148 +939,9 @@ function draw() {
     </div>
   
     <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-9', 'p5-code-9')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-9" src="/iframes/src-scripts-introp5-8-7-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-9" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let img1,img2 // declare variables for my images;
-
-// pre load runs even before setup! it will wait until everything is done and loaded beforemoving on with p5.
-
-// transformations: translate, rotate, scale 
-
-
-let img1a = 0; //angle of rotation for img1
-let img1rSpeed = 0.002;// speed of rotation
-
-let img2a = 0; //angle of rotation for img1
-let img2rSpeed = -0.0003;// speed of rotation
-let img2s = 1;
-
-function preload(){
-
-  img1 = loadImage("/assets/p5img/img1.jpeg");
-
- img2 = loadImage("/assets/p5img/img2.jpeg");
-}
-
-function setup() {
-  createCanvas(400, 400);
-   img1.resize(600,0);
-   img2.resize(600,0);
- 
-    blendMode(EXCLUSION);
-}
-
-function draw() {
-  //background(220);
-  
-  
-
-  // image 2 draw state
-
-
-  push();
-  translate(200,200);
-  rotate(img2a)
-  scale(img2s);
-  image(img2,-img2.width/2,-img2.height/2);
-  pop();
-  
-  img2a+=img2rSpeed;
-  
-  img2s+=0.001;
-  // animation control loop
-  if(img2s&gt;2){
-    img2s = random(1,2);
-    img2rSpeed = random(0.001,0.01);
-  }
-  
-  
- //heres a grid 
-    strokeWeight(8);  
-  for(let x = 0;x&lt;width;x+=20){
-
-    line(x,0,x,width);
-    line(0,x,height,x);
-  }
-  
-  
-     // IMAGE 1
-  push(); // start image 1 state 
-  translate(200,200);
-  point(0,0);
-  rotate(img1a);
-  tint(255,0,0,100);
-  image(img1,-img1.width/2,-img1.height/2);// image to show (as a variable), x, y pos (default works like square or rectangle)
-  //filter(INVERT);
-
-  filter(BLUR,10);
-  pop(); // end image 1 state
-  img1a+=img1rSpeed;
-  
-  
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-10', 'p5-code-10')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-10" src="/iframes/src-scripts-introp5-8-8-iframe.html" width="400" height="300" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-10" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let sprite;
-let bg;
-
-let xOffset = 40;
-let yOffset = 100;
-
-let xAnimOffset = 360; // the number of pixels we need to offset IF we are progressing through our sprite sheet!
-
-let animState = 2;
-
-let a = 0;
-
-function preload() {
-  sprite = loadImage("/assets/p5img/sprite.png");
-  bg = loadImage("/assets/p5img/img3.jpeg");
-}
-
-function setup() {
-  createCanvas(400, 300);
-  //frameRate(10); // takes number and converts to frames per second
-  bg.resize(400, 0);
-  //uncomment the save gif in order to save the gif to your computer!
- // saveGif("cat.gif",3);
-}
-
-function draw() {
-  image(bg, 0, 0);
-  image(
-    sprite,
-    0,
-    0,
-    sprite.width * 1.1,
-    sprite.height,
-    xOffset + xAnimOffset * animState,
-    yOffset
-  );
- console.log(frameCount);
-  if (frameCount % 10 == 0) {
-    animState++;
-
-    if (animState &gt; 2) {
-      animState = 0;
-    }
-  }
-
-  translate(20, 20);
-  rotate(a);
-  square(-10, -10, 20);
-  a += 0.1;
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-11', 'p5-code-11')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-11" src="/iframes/src-scripts-introp5-8-9-iframe.html" width="800" height="800" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-11" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 200;
+      <button onclick="toggleP5View('p5-iframe-4', 'p5-code-4')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
+      <iframe id="p5-iframe-4" src="/iframes/src-scripts-art151-transformations-9-iframe.html" width="800" height="800" style="border:1px solid #ccc;display:block;"></iframe>
+      <pre id="p5-code-4" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 200;
 let xSpeed = 2;
 let y = 200; 
 let w = 100; 

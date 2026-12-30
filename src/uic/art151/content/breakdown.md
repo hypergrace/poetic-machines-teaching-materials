@@ -1,6 +1,7 @@
-- 18% - Coding Sketches
-- 18% - Project 1
-- 18% - Project 2
-- 18% - Project 3
-- 18% - Group Presentation
-- 10% - Participation
+- 30% - Assignments (ten, 3% each)
+- 45% - Projects (three, 15% each. Projects 2 and 3 include a 2% proposal)
+- 25% - Participation
+  - 10% - Lecture checks and responses (five, 2% each)
+  - 2% - Syllabus quiz and AI ethics quiz (1% each)
+  - 6% - Project drafts and feedback (three, 2% each)
+  - 7% - Class participation, first sketch and closing reflection

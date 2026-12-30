@@ -45,6 +45,47 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-arduino.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    
+<style>
+  .row table { width: 100%; margin: 1em 0; }
+  .row table th, .row table td { padding: 0.5em; border: 1px solid #dee2e6; vertical-align: top; }
+  html.in-canvas #sidebar,
+  html.in-canvas #mobile-nav-toggle { display: none !important; }
+  html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
+  html.in-canvas .row > .col-sm-6:only-of-type,
+  html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  @media (max-width: 767px) {
+    html.in-canvas .row > .col-sm-6 { width: 100%; }
+  }
+</style>
+<script>
+  (function () {
+    if (window.self === window.top) return;
+    document.documentElement.classList.add("in-canvas");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        if (a.host !== location.host || /\.pdf$/i.test(a.pathname)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    });
+
+    var last = 0;
+    function sendHeight() {
+      var height = Math.max(600, Math.ceil(document.body.getBoundingClientRect().height) + 40);
+      if (Math.abs(height - last) < 10) return;
+      last = height;
+      window.parent.postMessage({ subject: "lti.frameResize", height: height }, "*");
+    }
+    window.addEventListener("load", function () {
+      sendHeight();
+      if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+    });
+  })();
+</script>
+
   </head>
 
     <body>
@@ -81,26 +122,16 @@
               
                
               
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
 
               <li class="mb-1">
-                <a href="/uic/art151/schedule/">
+                <a href="/uic/art151/computational-dialogues/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Schedule
+                 Computational Dialogues
             
              
                  
@@ -115,6 +146,87 @@
                
               
                
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/lectures/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Lectures
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
                
               
@@ -141,39 +253,14 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/presentation/">
+                <a href="/uic/art151/schedule/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Group Presentation
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
+                 Schedule
             
              
                  
@@ -183,6 +270,29 @@
               
               
               
+              
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -298,7 +408,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 6 : Project 1: Generative Drawing Machine
+                    Week 6 : Project 1: Drawing Machine, Installed
             
              
                  
@@ -317,7 +427,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 7 : Interactivity and Conditionals
+                    Week 7 : Animation Loops
             
              
                  
@@ -336,7 +446,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 8 : Transformations and Media
+                    Week 8 : Transformations
             
              
                  
@@ -355,7 +465,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 9 : Motion, Animation, Incrementation
+                    Week 9 : Media
             
              
                  
@@ -374,7 +484,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 10 : Work Week, Presentation + Project 2
+                    Week 10 : Interactivity and Conditionals
             
              
                  
@@ -393,7 +503,26 @@
                     aria-expanded="false"
                   >
                 
-                    Week 11 : Project 2: Animated Tableaus
+                    Week 11 : Project 2: Animated Tableau in Space
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/12/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                    Week 12 : Sound and Music
             
              
                  
@@ -412,7 +541,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 13 : Arrays
+                    Week 13 : Bodies in Virtual Space
             
              
                  
@@ -431,30 +560,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 14 : Project 3 Prep
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/12/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                    Week 12 : Objects
+                    Week 14 : Project 3 Draft
             
              
                  
@@ -473,19 +579,13 @@
                     aria-expanded="false"
                   >
                 
-                    Week 15 : Project 3 - New Art City
+                    Week 15 : Project 3: Immersive World
             
              
                  
                   </button>
                 </a>
               </li>
-              
-               
-              
-               
-              
-               
               
               
             
@@ -494,255 +594,48 @@
         </div>
       
         
-<div class="col-sm-6">
-  <h1>Group Presentations</h1>
-  <strong>Overview</strong>
-  <p>
-    You and 5-6 of your classmates will prepare a presentation on an area of art and technology studies. Groups will be arranged by topic. Each student must select one artist from that topic. Each student should present 4-5 minutes.   
-    
-     </p>
-<p>
-  Note that these topics fall outside of what we work on with p5.js. This is an opportunity to explore other areas of creative coding and digital art. Pay particular attention to how the artist you select uses code and other technology.
-  </p>
-
-  <h2>Presentation Criteria</h2>
-
-   <strong>1. Artist Presentations </strong>
-   <p>Each student will present on their selected artist for about ~4 minutes, covering the following points:</p>
-  <ul>
-    <li>For each artist, present 1 or 2 artworks</li>
-    <li>Discuss how the work relates to the topic / technique</li>
-    <li>Read and discuss the artist's descriptions of these works (if available, if not, maybe don't pick that artwork!)</li>
-    <li>Give your own sense of the work: what do you see, how does it make you feel, what do you think it's about?</li>
-    <li>Why did you choose this artist? How do your interests in or outside of school intersect with this topic / technique?</li>
-  </ul>
-  
-  <strong>2. Group Discussion</strong>
-  <p>After all individual presentations, the group will discuss the topic collectively, making connections between the different artists and artworks presented. Your group is responsible for leading this discussion and ensuring that all members contribute.</p> 
-  
-  <p>To structure the discussion, come up with one discussion question per student. Each student in the group should contribute to the discussion by responding to at least one of their peers questions. You should spend about 5 minutes on this concluding discussion.</p>
-
-<h2>Presenting Tips</h2>
+<div class="col-sm-6"><h1>Who wrote this?</h1>
+<p>You can now ask an AI tool for a sketch and have one in seconds. So why learn to code by hand?</p>
+<p>In this course, code is a material, the way paint or clay is. You learn a material by handling it. When a loop does something you didn't expect, that surprise is often where the work begins. If a tool skips that moment for you, you get an image, but you don't get the understanding that lets you make the next one.</p>
+<p>There are other questions too. AI coding tools learned from code that people wrote and shared, and most of those people were never asked. In 2022, programmers sued GitHub, Microsoft and OpenAI over this. In September 2026 an appeals court ruled against them on one claim, about removed copyright information. It left open whether removing that information to prepare training data breaks the law. Running these tools also uses energy.</p>
+<p>The people who make p5.js have thought about this. They let contributors use AI to explain code or suggest ways to debug it. They don't accept large blocks of AI-written code, or code the contributor doesn't understand. Our class follows a similar line. The course policy is on the <a href="/uic/art151/syllabus/">syllabus</a>.</p>
+<h2>Read</h2>
 <ul>
-  <li>Write in your own words and avoid copying directly from sources.</li>
-  <li>No AI text. Despite being the policy of the class, AI text sounds bland and lacks perspective. Let us hear your voice.</li>
-  <li>Do not read directly from your slides. Trust that your audience is able to read the slides and use your voice to expand on what you include in your slides.</li>
-  <li>Avoid including large blocks of text on your slides; use bullet points and visuals instead.</li>
-  <li>Show us the artist's work through images, videos, or other media. I cannot stress this enough! If your artist is a games artist, find a video that showcases the gameplay so the audience can experience it.</li>
-  <li>Select artworks that are engaging and provide a clear sense of the artist's style and approach. Select works that have videos, images, or other engaging media that support your presentation.</li>
-  <li>Write notes for your presentation if you think that will be helpful. Do not read from your notes, but use them as a guide to keep your presentation organized and on track.</li>
-  <li>Know your material. At the end of your research and preparation, your confidence in this artist and their work will make your presentation more engaging and informative.</li>
+<li><a href="https://github.com/processing/p5.js/blob/main/AI_USAGE_POLICY.md">p5.js AI usage policy</a>, about 5 minutes</li>
+<li>Winnie Soon and Geoff Cox, <a href="https://hackmd.io/@aesthetic-programming/BkXxIncXK">&quot;Machine unlearning&quot;</a>, chapter 10 of <em>Aesthetic Programming</em>, the opening section</li>
 </ul>
+<h2>Exercise: explain this sketch</h2>
+<p>An AI tool wrote the sketch below for a request like &quot;circles that drift and bounce off the edges&quot;. You don't need an AI account for this exercise.</p>
+<pre class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;white-space:pre;"><code class="language-javascript">let circles = [];
 
-<h2>Presentation Topics</h2>
+function setup() {
+  createCanvas(400, 400);
+  for (let i = 0; i &lt; 100; i++) {
+    circles.push({
+      x: random(width), y: random(height), r: random(5, 20),
+      dx: random(-1, 1), dy: random(-1, 1)
+    });
+  }
+}
 
-
-  
-  <h3>Generative Art</h3>
-  <h5>artists:</h5>
-  <div>
-    <ul>
-      
-      <li>
-        <a href="https://www.veramolnar.com/">Vera Molnar</a>
-      </li>
-      
-      <li>
-        <a href="https://www.stephaniedinkins.com/">Stephanie Dinkins</a>
-      </li>
-      
-      <li>
-        <a href="https://reas.com/">Casey Reas</a>
-      </li>
-      
-      <li>
-        <a href="https://tegabrain.com/about">Tega Brain</a>
-      </li>
-      
-      <li>
-        <a href="https://www.memo.tv/">Memo Atken</a>
-      </li>
-      
-      <li>
-        <a href="https://zachblas.info/">Zach Blas</a>
-      </li>
-      
-      <li>
-        <a href="https://www.random-international.com/">Random International</a>
-      </li>
-      
-      <li>
-        <a href="https://entangledothers.studio/">Sofia Crespo</a>
-      </li>
-      
-      <li>
-        <a href="https://sarahmeyohas.com/cloud-of-petals/">Sarah Meyohas</a>
-      </li>
-      
-      <li>
-        <a href="https://www.am-cb.net/en">Adrian M &amp; Clair B</a>
-      </li>
-      
-      <li>
-        <a href="https://en.wikipedia.org/wiki/Hito_Steyerl">Hito Steyerl</a>
-      </li>
-      
-      <li>
-        <a href="https://katharinabrunner.de/">Katherina Brunner</a>
-      </li>
-      
-      <li>
-        <a href="https://joantruckenbrod.com/">Joan Truckenbrod</a>
-      </li>
-      
-      <li>
-        <a href="https://leetusman.com/">Lee Tusman</a>
-      </li>
-      
-      <li>
-        <a href="https://zach.li/">Zach Liebermann</a>
-      </li>
-      
-      <li>
-        <a href="https://lauren-mccarthy.com/">Lauren Lee McCarthy</a>
-      </li>
-      
-      <li>
-        <a href="https://leeblalock.com">Lee Blalock</a>
-      </li>
-      
-    </ul>
-  </div>
-
-
-  
-  <div>
-    <ul>
-      
-    </ul>
-  </div>
-  
-  <h3>Sound and Music</h3>
-  <h5>artists:</h5>
-  <div>
-    <ul>
-      
-      <li>
-        <a href="https://www.generativemusic.com/">Brian Eno &amp; Peter Chilvers</a>
-      </li>
-      
-      <li>
-        <a href="https://vtol.cc">&quot;::vtol::
-</a>
-      </li>
-      
-      <li>
-        <a href="https://en.wikipedia.org/wiki/The_Hub_(band)">The Hub</a>
-      </li>
-      
-      <li>
-        <a href="https://web.archive.org/web/20171007070238/http://adhoc.fm/post/sensation-breath-kaitlyn-aurelia-smith/">Kaitlyn Aurelia Smith</a>
-      </li>
-      
-      <li>
-        <a href="https://lisasettegallery.com/artist/julianne-swartz/">Julianne Swartz</a>
-      </li>
-      
-      <li>
-        <a href="https://en.wikipedia.org/wiki/Ryoji_Ikeda">Ryoji Ikeda</a>
-      </li>
-      
-      <li>
-        <a href="https://zimoun.net/">Zimoun</a>
-      </li>
-      
-      <li>
-        <a href="https://www.laurensarahhayes.com/">Lauren Sarah Hayes</a>
-      </li>
-      
-      <li>
-        <a href="https://pamelaz.com/">Pamela Z</a>
-      </li>
-      
-      <li>
-        <a href="https://www.factmag.com/2012/11/15/speaking-in-code-holly-herndon-explains-why-the-laptop-is-the-most-personal-instrument-the-world-has-ever-known/">Holly Herndon</a>
-      </li>
-      
-    </ul>
-  </div>
-
-
-  
-  <div>
-    <ul>
-      
-    </ul>
-  </div>
-  
-  <h3>Games &amp; Simulation</h3>
-  <h5>artists:</h5>
-  <div>
-    <ul>
-      
-      <li>
-        <a href="https://iancheng.com">Ian Cheng</a>
-      </li>
-      
-      <li>
-        <a href="https://hcsoftware.sourceforge.net/jason-rohrer/">Jason Rohrer</a>
-      </li>
-      
-      <li>
-        <a href="https://danielben.itch.io/">Daniel Benmergui</a>
-      </li>
-      
-      <li>
-        <a href="https://coryarcangel.com/">Cory Archangel</a>
-      </li>
-      
-      <li>
-        <a href="https://www.eriksvedang.com/">Erik Svedang</a>
-      </li>
-      
-      <li>
-        <a href="https://everest-pipkin.com/">Everest Pipkin</a>
-      </li>
-      
-      <li>
-        <a href="https://karastonesite.com">Kara Stone</a>
-      </li>
-      
-      <li>
-        <a href="https://kristinmcwharter.com">Kristin McWharter</a>
-      </li>
-      
-      <li>
-        <a href="https://bogost.com/games/">Ian Bogost</a>
-      </li>
-      
-      <li>
-        <a href="http://www.localstyle.tv/projects.html">localStyle</a>
-      </li>
-      
-      <li>
-        <a href="https://karastonesite.com/">Kara Stone</a>
-      </li>
-      
-      <li>
-        <a href="https://pippinbarr.com/">Pippin Barr</a>
-      </li>
-      
-    </ul>
-  </div>
-
-
-  
-  <div>
-    <ul>
-      
-    </ul>
-  </div>
-  
+function draw() {
+  background(20, 30, 60);
+  noStroke();
+  fill(180, 210, 255, 120);
+  for (let c of circles) {
+    c.x += c.dx;
+    c.y += c.dy;
+    if (c.x &lt; 0 || c.x &gt; width) c.dx *= -1;
+    if (c.y &lt; 0 || c.y &gt; height) c.dx *= -1;
+    circle(c.x, c.y, c.r);
+  }
+}</code></pre>
+<p>Copy it into the <a href="https://editor.p5js.org/">p5.js web editor</a> and let it run for a full minute. Then write three or four sentences in Canvas:</p>
+<ol>
+<li>What happens over time? Does it match the request?</li>
+<li>Which line can you explain? Which line can't you explain yet?</li>
+<li>If you handed this in, what could you honestly say you made?</li>
+</ol>
 </div>
 
       
