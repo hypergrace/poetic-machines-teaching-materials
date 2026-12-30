@@ -22,7 +22,7 @@ Ultimately, you will choose three images your drawing machine has created. Use `
 - use `random()` and/or `noise()`
 - use `randomSeed()` or `noiseSeed()` and select three final images from the same machine
 - install the images in your New Art City room: at least one hung as an image and at least one wrapped onto a 3D form
-- you are present for critique and participate in others' critique
+- you are present for critique, explain your code line by line, and participate in others' critique
 - no WEBGL or 3D.
 
 #### submission

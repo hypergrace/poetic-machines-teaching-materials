@@ -1,6 +1,6 @@
 ### Assignments (30%)
 
-Most weeks you will complete a short assignment that practices that week's technique. Each one is described on its week's page. Coding sketches are graded on effort: a complete, good-faith attempt earns full credit, even if it doesn't fully work.
+Most weeks you will complete a short assignment that practices that week's technique. Each one is described on its week's page. Most are graded on effort: a complete, good-faith attempt earns full credit, even if it doesn't fully work.
 
 You post every assignment and project to a Canvas discussion, so the class can see and learn from each other's work. Each post has your group number, your p5.js link, a screenshot and one sentence about a choice you made. If you have a good reason not to share a piece, talk to me.
 
@@ -20,7 +20,7 @@ In the in-person section, every student shows every project in class. In the onl
 
 ### Late work
 
-Coding sketches may be submitted up to one week after the end of their module for half credit. After that, they receive no credit. Projects may be submitted late with a penalty of one letter grade for each week they are late.
+Assignments may be submitted up to one week after the end of their module for half credit. After that, they receive no credit. Projects may be submitted late with a penalty of one letter grade for each week they are late.
 
 ### Generative AI
 
@@ -31,6 +31,8 @@ Here, generative AI means any tool that produces code, text, images, sound or 3D
 **What you may not do.** You may not use AI to generate code, images, sound, 3D models or writing that you submit. The work you hand in should be your own, and you should be able to explain it. The one exception is the assignment "Computational dialogues new and old", where you generate images on purpose and keep a log. Those images stay in that assignment and can't be used in your projects.
 
 **Tell me.** If an AI tool helped you understand something, add a comment in your code that names the tool and what you asked.
+
+**Explain your work.** In critique, you will walk us through your work line by line. If you can't explain part of your work yet, bring it to office hours and we'll work through it together. If your group isn't showing that project in class, explain your code line by line in your change note instead.
 
 **Why.** This class is about the craft of creative coding and the link between computational thinking and an artistic eye. Generating code skips the practice that builds both.
 
