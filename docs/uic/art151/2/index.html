@@ -45,6 +45,47 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-arduino.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    
+<style>
+  .row table { width: 100%; margin: 1em 0; }
+  .row table th, .row table td { padding: 0.5em; border: 1px solid #dee2e6; vertical-align: top; }
+  html.in-canvas #sidebar,
+  html.in-canvas #mobile-nav-toggle { display: none !important; }
+  html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
+  html.in-canvas .row > .col-sm-6:only-of-type,
+  html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  @media (max-width: 767px) {
+    html.in-canvas .row > .col-sm-6 { width: 100%; }
+  }
+</style>
+<script>
+  (function () {
+    if (window.self === window.top) return;
+    document.documentElement.classList.add("in-canvas");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        if (a.host !== location.host || /\.pdf$/i.test(a.pathname)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    });
+
+    var last = 0;
+    function sendHeight() {
+      var height = Math.max(600, Math.ceil(document.body.getBoundingClientRect().height) + 40);
+      if (Math.abs(height - last) < 10) return;
+      last = height;
+      window.parent.postMessage({ subject: "lti.frameResize", height: height }, "*");
+    }
+    window.addEventListener("load", function () {
+      sendHeight();
+      if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+    });
+  })();
+</script>
+
   </head>
 
     <body>
@@ -81,26 +122,16 @@
               
                
               
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
 
               <li class="mb-1">
-                <a href="/uic/art151/schedule/">
+                <a href="/uic/art151/computational-dialogues/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Schedule
+                 Computational Dialogues
             
              
                  
@@ -115,6 +146,87 @@
                
               
                
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/lectures/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Lectures
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
                
               
@@ -141,39 +253,14 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/presentation/">
+                <a href="/uic/art151/schedule/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Group Presentation
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
+                 Schedule
             
              
                  
@@ -183,6 +270,29 @@
               
               
               
+              
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -298,7 +408,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 6 : Project 1: Generative Drawing Machine
+                    Week 6 : Project 1: Drawing Machine, Installed
             
              
                  
@@ -317,7 +427,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 7 : Interactivity and Conditionals
+                    Week 7 : Animation Loops
             
              
                  
@@ -336,7 +446,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 8 : Transformations and Media
+                    Week 8 : Transformations
             
              
                  
@@ -355,7 +465,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 9 : Motion, Animation, Incrementation
+                    Week 9 : Media
             
              
                  
@@ -374,7 +484,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 10 : Work Week, Presentation + Project 2
+                    Week 10 : Interactivity and Conditionals
             
              
                  
@@ -393,7 +503,26 @@
                     aria-expanded="false"
                   >
                 
-                    Week 11 : Project 2: Animated Tableaus
+                    Week 11 : Project 2: Animated Tableau in Space
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/12/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                    Week 12 : Sound and Music
             
              
                  
@@ -412,7 +541,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 13 : Arrays
+                    Week 13 : Bodies in Virtual Space
             
              
                  
@@ -431,30 +560,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 14 : Project 3 Prep
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/12/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                    Week 12 : Objects
+                    Week 14 : Project 3 Draft
             
              
                  
@@ -473,19 +579,13 @@
                     aria-expanded="false"
                   >
                 
-                    Week 15 : Project 3 - New Art City
+                    Week 15 : Project 3: Immersive World
             
              
                  
                   </button>
                 </a>
               </li>
-              
-               
-              
-               
-              
-               
               
               
             
@@ -596,11 +696,13 @@
   <h2>Homework</h2>
 
    
-  <h3>Coding Sketch: Self Portrait</h3>
+  <h3>Assignment: Self Portrait</h3>
   
-  <p>Find a selfie or take one. Create an interpretation of it using 2D shapes in P5.JS. You can to be accurate, or create an interesting abstraction based on the image. Look at the 2D shapes on https://p5js.org/reference/.</p>
+  <p>Find a selfie or take one. Create an interpretation of it using 2D shapes in P5.JS. You can be accurate, or create an interesting abstraction based on the image. Look at the 2D shapes on https://p5js.org/reference/.</p>
   
-  <p>Bonus for using more advanced 2D primitives -- quads, arcs, and I encourage you to lookup how to use Vertexes!</p>
+  <p>Bonus for using more advanced 2D primitives -- quads, arcs, and I encourage you to look up how to use Vertexes!</p>
+  
+  <p>Post it to this week&#39;s Canvas discussion with your group number, your p5.js link, a screenshot and one sentence about a choice you made.</p>
        
 
   <h3>Readings</h3>

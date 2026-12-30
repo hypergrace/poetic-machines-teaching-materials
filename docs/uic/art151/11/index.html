@@ -45,6 +45,47 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-arduino.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    
+<style>
+  .row table { width: 100%; margin: 1em 0; }
+  .row table th, .row table td { padding: 0.5em; border: 1px solid #dee2e6; vertical-align: top; }
+  html.in-canvas #sidebar,
+  html.in-canvas #mobile-nav-toggle { display: none !important; }
+  html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
+  html.in-canvas .row > .col-sm-6:only-of-type,
+  html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  @media (max-width: 767px) {
+    html.in-canvas .row > .col-sm-6 { width: 100%; }
+  }
+</style>
+<script>
+  (function () {
+    if (window.self === window.top) return;
+    document.documentElement.classList.add("in-canvas");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        if (a.host !== location.host || /\.pdf$/i.test(a.pathname)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    });
+
+    var last = 0;
+    function sendHeight() {
+      var height = Math.max(600, Math.ceil(document.body.getBoundingClientRect().height) + 40);
+      if (Math.abs(height - last) < 10) return;
+      last = height;
+      window.parent.postMessage({ subject: "lti.frameResize", height: height }, "*");
+    }
+    window.addEventListener("load", function () {
+      sendHeight();
+      if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+    });
+  })();
+</script>
+
   </head>
 
     <body>
@@ -81,26 +122,16 @@
               
                
               
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
 
               <li class="mb-1">
-                <a href="/uic/art151/schedule/">
+                <a href="/uic/art151/computational-dialogues/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Schedule
+                 Computational Dialogues
             
              
                  
@@ -115,6 +146,87 @@
                
               
                
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/lectures/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Lectures
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
                
               
@@ -141,39 +253,14 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/presentation/">
+                <a href="/uic/art151/schedule/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Group Presentation
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
+                 Schedule
             
              
                  
@@ -183,6 +270,29 @@
               
               
               
+              
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -298,7 +408,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 6 : Project 1: Generative Drawing Machine
+                    Week 6 : Project 1: Drawing Machine, Installed
             
              
                  
@@ -317,7 +427,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 7 : Interactivity and Conditionals
+                    Week 7 : Animation Loops
             
              
                  
@@ -336,7 +446,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 8 : Transformations and Media
+                    Week 8 : Transformations
             
              
                  
@@ -355,7 +465,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 9 : Motion, Animation, Incrementation
+                    Week 9 : Media
             
              
                  
@@ -374,7 +484,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 10 : Work Week, Presentation + Project 2
+                    Week 10 : Interactivity and Conditionals
             
              
                  
@@ -393,7 +503,26 @@
                     aria-expanded="false"
                   >
                 
-                    Week 11 : Project 2: Animated Tableaus
+                    Week 11 : Project 2: Animated Tableau in Space
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/12/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                    Week 12 : Sound and Music
             
              
                  
@@ -412,7 +541,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 13 : Arrays
+                    Week 13 : Bodies in Virtual Space
             
              
                  
@@ -431,30 +560,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 14 : Project 3 Prep
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/12/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                    Week 12 : Objects
+                    Week 14 : Project 3 Draft
             
              
                  
@@ -473,19 +579,13 @@
                     aria-expanded="false"
                   >
                 
-                    Week 15 : Project 3 - New Art City
+                    Week 15 : Project 3: Immersive World
             
              
                  
                   </button>
                 </a>
               </li>
-              
-               
-              
-               
-              
-               
               
               
             
@@ -515,218 +615,79 @@
 <div class="col-sm-6 order-2">
 
 <div class = "card">
-<h1>Project 2: Animated Tableaus</h1>
+<h1>Project 2: Animated Tableau in Space</h1>
 
 
-<h2>Overview</h2>
-<p>Using p5*js, use the canvas to create an animated artwork. In our tutorials, we have seen two different ways of approaching animation and movement in p5. Many of you will find it convenient to choose one or the other, but both approaches can be combined in interesting ways as well.</p>
-<p>In both cases, you should aim to use coding elements which support your artistic vision, integrating elements from this module with the previous module. You do not need to use all of these, but you will likely use three or four from each module. What I am most interested in is that you have created a compelling animated sketch that evidences two weeks of work. As a review:</p>
-<h3>Module 1: Generative art</h3>
+<h3>Project 2: Animated Tableau in Space</h3>
+<p>We are now composing in time, and for a place in your New Art City room. Using p5*js, use the canvas to create an animated artwork. You may make a gamelike animation, a sketch of a scene of an animated narrative, or a moving composition that continues in the aesthetic of generative art.</p>
+<h4>Narrative &quot;Tableau&quot;</h4>
+<p>When we hear the word &quot;animation&quot;, we might think of a scene with a background and foreground which either plays automatically (more scene or narrative adjacent) or is activated by interactivity (more game like).</p>
+<p>You should not aim to create an entire narrative or playable game with win and lose conditions. This is what is meant by &quot;tableau&quot;. Aim instead to create something that gestures towards that: in the case of the narrative scene, maybe you are setting the scene just before the story starts. In the case of the interactive element, you may aim to have a convincing and satisfying interactive behavior that moves a character along.</p>
+<h4>Generative Art Moving &quot;Tableau&quot;</h4>
+<p>You may elect to continue working in a more geometric and visually abstract fashion as we saw in the first project, except this time your work will require motion. This time you should <em>not</em> use noLoop() as we want for your composition to change over time. In this approach, you may use any and all of the techniques described above to create movement, including interactivity, changing variables linearly (+,-, for example), animation loops, LFOs, sine wave or circular movement, translate, rotate, etc. The difference is primarily that you are not trying to render a scene, but working with shapes (or images!) to create a more abstract visual.</p>
+<p>In our tutorials, we have seen two different ways of approaching animation and movement in p5. Many of you will find it convenient to choose one or the other, but both approaches can be combined in interesting ways as well.</p>
+<h4>Requirements</h4>
 <ul>
-<li>variables</li>
+<li>your sketch must be animated: do not use <code>noLoop()</code></li>
+<li>choose a narrative, game-like or generative moving tableau</li>
+<li>use at least three techniques from Module 1 and at least three from Module 2 (reviewed below)</li>
+<li>export a loop with <code>saveGif()</code> and install it in your room</li>
+<li>add at least one object you scanned in Polycam, chosen because it belongs in the tableau</li>
+<li>you are present for critique and participate in others' critique</li>
+</ul>
+<h4>Submission</h4>
+<p>Submit a short proposal first. Then post these to the Project 2 discussion in Canvas:</p>
+<ul>
+<li>your p5.js URL</li>
+<li>the link to your New Art City room</li>
+<li>a 15 to 30 second screen recording that shows any interactivity the loop can't</li>
+<li>your change note</li>
+</ul>
+<p>In both cases, you should aim to use coding elements which support your artistic vision, integrating elements from this module with the previous module. You do not need to use all of these, but you will likely use three or four from each module. What I am most interested in is that you have created a compelling animated sketch that evidences two weeks of work. As a review:</p>
+<h4>Module 1: Generative art</h4>
+<ul>
+<li>variables (in both local and global scope)</li>
 <li>simple 2D shapes</li>
-<li>complex shapes with beginShape(), endShape(), and either vertex() or curveVertex()</li>
+<li>complex shapes with <code>beginShape()</code>, <code>endShape()</code>, and <code>vertex()</code></li>
 <li>for loops
 -- index style (where the for loop variable increments by one)
 -- drawing element style (where the for loop variable increments by some amount that is useful to a drawing operation)</li>
 <li>nested for loops</li>
-<li>randomness</li>
-<li>noise</li>
-<li>if/else conditional statements</li>
+<li><code>random()</code></li>
+<li><code>noise()</code></li>
+<li><code>if/else</code> conditional statements</li>
 </ul>
-<h3>Module 2: Animation and Movement</h3>
+<h4>Module 2: Animation and Movement</h4>
 <ul>
-<li>changing variables with +=, ++, etc.</li>
-<li>using noise() with frameCount to fluidly change the output</li>
+<li>changing variables with <code>+=</code>, <code>++</code>, etc.</li>
+<li>using <code>noise()</code> with <code>frameCount</code> to fluidly change the output</li>
 <li>opacity/transparency (either in background or stroke/fill to create different effects)</li>
 <li>images
--- textured images with tint() and filter()
+-- textured images with <code>tint()</code> and <code>filter()</code>
 -- sprite animations or characters</li>
 <li>transformations
--- translate()
--- rotate()
--- scale()</li>
+-- <code>translate()</code>
+-- <code>rotate()</code>
+-- <code>scale()</code></li>
 <li>sinusoidal movement
--- drawing in a circular fashion with sin() and cos()
--- drawing in a spiral fashion with sin() and cos() and a changing radius
--- moving elements in a sine wave fashion with sin() and a changing angle input</li>
+-- drawing in a circular fashion with <code>sin()</code> and <code>cos()</code>
+-- drawing in a spiral fashion with <code>sin()</code> and <code>cos()</code> and a changing radius
+-- moving elements in a sine wave fashion with <code>sin()</code> and a changing angle input</li>
+<li>easing
+-- smooth changes in position to create a more naturalistic movement (e.g. <code>let easing = 0.01; let x = 100; let targetX = 200; let dx= targetX - x; x += dx * easing;</code>)</li>
 <li>animation loops
--- if/else loops (ex. 0-&gt;255)
--- if/else loops with &quot;bounce&quot; (ex. 0-&gt;255-&gt;0);</li>
+-- if/else loops (e.g. loop from 0 to 255 and back <code>let x = 0; x++; if (x&gt;255){x=0;}</code>)
+-- if/else loops with &quot;bounce&quot; (e.g. 0-&gt;255-&gt;0);</li>
 <li>&quot;LFO&quot; (low frequency oscillator) modulation of animation loops (a slower loop that modifies the speed of the first loop)</li>
 <li>interactivity
--- from keyboard input
--- from mouse input</li>
-<li>arrays</li>
+-- from keyboard input (<code>key()</code>, <code>function keyPressed()</code>)
+-- from mouse input (<code>mouseX</code>,<code>mouseY</code>, <code>function mousePressed()</code>)</li>
 </ul>
-<h2>Gamelike or Narrative &quot;Tableau&quot;</h2>
-<p>The first is closer to what we think of when we hear the word &quot;animation&quot;: a scene with a background and foreground which either plays automatically (more scene or narrative adjacent) or is activated by interactivity (more game like).</p>
-<p>Your project does not need to (and probably should not) aim to create an entire narrative or playable game with win and lose conditions. This is what is meant by &quot;tableau&quot;. Aim instead to create something that gestures towards that: in the case of the narrative scene, maybe you are setting the scene just before the story starts. In the case of the interactive element, you may aim to have a convincing and satisfying interactive behavior that moves a character along.</p>
-<h2>Generative Art Moving &quot;Tableau&quot;</h2>
-<p>You may elect to continue working in a more geometric and visually abstract fashion as we saw in the first project, except this time your work will require motion. This time you should <em>not</em> use noLoop() as we want for your composition to change over time. In this approach, you may any and all of the techniques described above to create movement, including interactivity, changing variables linearly (+,-, for example), animation loops, LFOs, sine wave or circular movement, translate, rotate, etc. The difference is primarily that you are not trying to render a scene, but working with shapes (or images!) to create a more abstract visual.</p>
 
 
 </div>
 
 
-
-<div class = "card">
-  <h3>Examples</h3>
-  
-
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-0', 'p5-code-0')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-0" src="/iframes/src-scripts-introp5-11-1-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-0" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let monkey;
-
-let headX = 125; 
-let headY = 125;
-
-let r = 50;
-
-let ballOn = true; 
-
-
-function preload(){
-  monkey = loadImage("/assets/p5img/monkey.png");
-}
-
-function setup() {
-  createCanvas(400, 400);
-}
-
-function draw() {
-  background(220);
-  image(monkey,0,0);
-  
-  push();
-  noFill();
-  stroke("red");
-  circle(headX,headY,r*2);
-  pop();
-
-  let d =dist(mouseX,mouseY,headX,headY);
-  
- let hover = d&lt;r;
-  
-  if(hover){
-    ballOn = false;
-  }
-  
-  if(ballOn){
-    circle(mouseX,mouseY,10);
-  }
-
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-1', 'p5-code-1')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-1" src="/iframes/src-scripts-introp5-11-2-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-1" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">// LFO example
-
-
-let a = 0;
-let speed = 0.1;
-let amp = 10; //unt of pixels this circle moves from left to right;
-
-// LFO to control or modulate the amplitude of our circle's sway but also the width of the circle
-let LFOa = 0;
-let LFOspeed = 0.009; // 
-let LFOamp = 100;
-
-function setup() {
-  createCanvas(400, 400);
-  noStroke();
-}
-
-function draw() {
-  background(0);
-  
-  
-  LFOa+=LFOspeed;
-  let LFO = sin(LFOa) * LFOamp; // base output of theLFO is -100 to 100
-  // ue base output to map to sway amp, w, g
-  amp = map(LFO,-100,100,10,200);
-  let w = map(LFO,-100,100,1,100);
-  let g = map(LFO,-100,100,0,255)
-  a+=speed;
-  fill(g);
-  let x = 200 + sin(a) * amp;
-  let y = 200;
-
-  circle(x,y,w);
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-2', 'p5-code-2')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-2" src="/iframes/src-scripts-introp5-11-3-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-2" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let monkey; 
-// transparent backgrounds are only possible in png! 
-
-let amp = 1; // thge amplitude of the monkey's circular movement
-// we want theLFO to change the amplitude of the monkey's circular movement
-
-let LFOa = 0; // angle for a sin wave that changes our amplitude
-let LFOamp = 100; // maximum amplitude of the LFO 
-let LFOspeed = 0.001; // small values cause it's slower! 
-
-let a = 0; 
-function preload(){
-  monkey = loadImage("/assets/p5img/monkey.png");
-}
-
-function setup() {
-  createCanvas(400, 400);
-}
-
-function draw() {
- // background(220);
-  // LFO code replacing basic animation loop
-  
-  LFOa+=LFOspeed; //update the LFO angle with the lfospeed
-  amp= sin(LFOa)*LFOamp; 
-  //console.log("monkey's amplitude " + amp);
-  
-  
-  
-  // basic animation loop
-//   amp++;
-  
-//   if (amp &gt; 500){
-//     amp = 0;
-//   }
-  
-  let x = sin(a) * amp + 200;  
-  let y = cos(a) * amp + 200;
-  translate(x,y)
-  rotate(a)
-  image(monkey,0,0);
-  a+= 0.02;
-
-}</code></pre>
-    </div>
-  <script>
-            function toggleP5View(iframeId, codeId) {
-              const iframe = document.getElementById(iframeId);
-              const code = document.getElementById(codeId);
-              if (iframe.style.display === 'none') {
-                iframe.style.display = '';
-                code.style.display = 'none';
-              } else {
-                iframe.style.display = 'none';
-                code.style.display = '';
-                // Trigger Prism.js syntax highlighting
-                if (window.Prism && code.querySelector('code')) {
-                  Prism.highlightElement(code.querySelector('code'));
-                }
-              }
-            }
-          </script>
-
-
-  </div>
 
   
    

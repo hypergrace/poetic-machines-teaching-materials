@@ -45,6 +45,47 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-arduino.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    
+<style>
+  .row table { width: 100%; margin: 1em 0; }
+  .row table th, .row table td { padding: 0.5em; border: 1px solid #dee2e6; vertical-align: top; }
+  html.in-canvas #sidebar,
+  html.in-canvas #mobile-nav-toggle { display: none !important; }
+  html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
+  html.in-canvas .row > .col-sm-6:only-of-type,
+  html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  @media (max-width: 767px) {
+    html.in-canvas .row > .col-sm-6 { width: 100%; }
+  }
+</style>
+<script>
+  (function () {
+    if (window.self === window.top) return;
+    document.documentElement.classList.add("in-canvas");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        if (a.host !== location.host || /\.pdf$/i.test(a.pathname)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    });
+
+    var last = 0;
+    function sendHeight() {
+      var height = Math.max(600, Math.ceil(document.body.getBoundingClientRect().height) + 40);
+      if (Math.abs(height - last) < 10) return;
+      last = height;
+      window.parent.postMessage({ subject: "lti.frameResize", height: height }, "*");
+    }
+    window.addEventListener("load", function () {
+      sendHeight();
+      if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+    });
+  })();
+</script>
+
   </head>
 
     <body>
@@ -81,26 +122,16 @@
               
                
               
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
 
               <li class="mb-1">
-                <a href="/uic/art151/schedule/">
+                <a href="/uic/art151/computational-dialogues/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Schedule
+                 Computational Dialogues
             
              
                  
@@ -115,6 +146,87 @@
                
               
                
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/lectures/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Lectures
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
                
               
@@ -141,39 +253,14 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/presentation/">
+                <a href="/uic/art151/schedule/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Group Presentation
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
+                 Schedule
             
              
                  
@@ -183,6 +270,29 @@
               
               
               
+              
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -298,7 +408,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 6 : Project 1: Generative Drawing Machine
+                    Week 6 : Project 1: Drawing Machine, Installed
             
              
                  
@@ -317,7 +427,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 7 : Interactivity and Conditionals
+                    Week 7 : Animation Loops
             
              
                  
@@ -336,7 +446,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 8 : Transformations and Media
+                    Week 8 : Transformations
             
              
                  
@@ -355,7 +465,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 9 : Motion, Animation, Incrementation
+                    Week 9 : Media
             
              
                  
@@ -374,7 +484,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 10 : Work Week, Presentation + Project 2
+                    Week 10 : Interactivity and Conditionals
             
              
                  
@@ -393,7 +503,26 @@
                     aria-expanded="false"
                   >
                 
-                    Week 11 : Project 2: Animated Tableaus
+                    Week 11 : Project 2: Animated Tableau in Space
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/12/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                    Week 12 : Sound and Music
             
              
                  
@@ -412,7 +541,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 13 : Arrays
+                    Week 13 : Bodies in Virtual Space
             
              
                  
@@ -431,30 +560,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 14 : Project 3 Prep
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/12/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                    Week 12 : Objects
+                    Week 14 : Project 3 Draft
             
              
                  
@@ -473,19 +579,13 @@
                     aria-expanded="false"
                   >
                 
-                    Week 15 : Project 3 - New Art City
+                    Week 15 : Project 3: Immersive World
             
              
                  
                   </button>
                 </a>
               </li>
-              
-               
-              
-               
-              
-               
               
               
             
@@ -519,87 +619,8 @@
 
 
 <p>You will earn the majority of your grade from your sustained and considered engagement with three projects. Each project will ask you to integrate fundamental technical and artistic creative coding techniques into a polished art work for a collective classroom critique.</p>
-<h3>Project 1: Generative Drawing Machine</h3>
-<p>Using p5*js, create a drawing machine. We are drawing on the legacy of artists working in the branch of creative coding called generative art, including artists such as Vera Molnar, Casey Reas, Joan Truckenbrod, Rafael Rozendaal, and Zach Lieberman.</p>
-<p>Your drawing machine is a <em>compositional system</em> built using the foundational technical elements of this semester.</p>
-<p><em>For loops</em> are a fundamental structure of create code that allow us to repeat a process like drawing a shape, but vary its position or color. We do this by using the structuring variable inside the for loop inside of drawing functions like <code>rect()</code> or <code>fill()</code>. A standard and reliable way to use a for loop is to nest one for loop inside another to create a grid of shapes. This provides you with a regular structure into which you will introduce variation.</p>
-<p><em>Global variables</em> are declared variables at the top of your sketch which allow you to tune your drawing machine. Think of this like your artist control panel. These variables must be integrated into your code in the draw loop to create significant and meaningful visual changes in how your drawing machine operates. <code>noiseScale</code> will control the effect of the <code>noise()</code> function. <code>spacing</code> may control the distance in pixels between each shape. <code>numShapes</code> may control the number of shapes in each row and column of a nested for loop drawing a grid. <code>sizeMin</code> and <code>sizeMax</code> might work together with the random variable to assign different size values to a shape with a range (e.g. <code>let w = random(sizeMin,sizeMax); circle(x,y,w);</code>).</p>
-<p><em>Randomness</em> will use the <code>random()</code> and/or <code>noise()</code> function to introduce non-linear or unexpected variation into how your shapes are drawn. You may randomize the color palette by declaring a variable <code>let r = random(100,150)</code> and using that as the red value in fill (e.g. <code>fill(r,100,0)</code>). You may offset the x position of each shape in your grid by declaring a variable <code>let xOffset = random(-10,10)</code> and adding that to the x position of each shape your drawing machine draws (e.g. <code>circle(x+xOffset,y,w)</code>).</p>
-<p>Once you've gotten your drawing machine up and running, tune your drawing machine by experimenting with the global variables you've created. You may be inspired to go back and add other elements to your machine.</p>
-<p>Ultimately, you will decide on a single image your drawing machine has created. Use <code>randomSeed()</code> and/or <code>noiseSeed</code> to &quot;lock in&quot; those. The idea here is challenge yourself to make more and more discerning artistic decisions.</p>
-<h4>requirements</h4>
-<ul>
-<li>use at least one <code>for loop</code>. Some A-level projects may use only one, but it's very likely you will need to use two or more <code>for loop</code>s, nested or otherwise.</li>
-<li>use at least global 4 variables that can be changed to influence the outcome of your generative drawing machine</li>
-<li>must be a static image. Use <code>noLoop()</code>. In other words, no animation.</li>
-<li>use <code>random()</code> and/or <code>noise()</code></li>
-<li>use <code>randomSeed()</code> or <code>noiseSeed()</code> and select one final version of your compositions</li>
-<li>you are present for critique and participate in others' critique</li>
-<li>no WEBGL or 3D.</li>
-</ul>
-<h4>submission.</h4>
-<p>Submit both your p5.js URL as well as your exported image using <code>save()</code> at the very bottom of your draw loop. <em>Note, if you use save without <code>noLoop()</code>, p5 will try to export images every frame of video!</em></p>
-<h3>Project 2: Animated Tableaus // Narrative, or Generative Art</h3>
-<p>We are now composing in time. Using p5*js, use the canvas to create an animated artwork. You may make a gamelike animation, a sketch of a scene of an animated narrative, or a moving composition that continues in the aesthetic of generative art.</p>
-<h4>Narrative &quot;Tableau&quot;</h4>
-<p>When we hear the word &quot;animation&quot;, we might think of a scene with a background and foreground which either plays automatically (more scene or narrative adjacent) or is activated by interactivity (more game like).</p>
-<p>You should not aim to create an entire narrative or playable game with win and lose conditions. This is what is meant by &quot;tableau&quot;. Aim instead to create something that gestures towards that: in the case of the narrative scene, maybe you are setting the scene just before the story starts. In the case of the interactive element, you may aim to have a convincing and satisfying interactive behavior that moves a character along.</p>
-<h4>Generative Art Moving &quot;Tableau&quot;</h4>
-<p>You may elect to continue working in a more geometric and visually abstract fashion as we saw in the first project, except this time your work will require motion. This time you should <em>not</em> use noLoop() as we want for your composition to change over time. In this approach, you may any and all of the techniques described above to create movement, including interactivity, changing variables linearly (+,-, for example), animation loops, LFOs, sine wave or circular movement, translate, rotate, etc. The difference is primarily that you are not trying to render a scene, but working with shapes (or images!) to create a more abstract visual.</p>
-<p>In our tutorials, we have seen two different ways of approaching animation and movement in p5. Many of you will find it convenient to choose one or the other, but both approaches can be combined in interesting ways as well.</p>
-<p>In both cases, you should aim to use coding elements which support your artistic vision, integrating elements from this module with the previous module. You do not need to use all of these, but you will likely use three or four from each module. What I am most interested in is that you have created a compelling animated sketch that evidences two weeks of work. As a review:</p>
-<h4>Module 1: Generative art</h4>
-<ul>
-<li>variables (in both local and global scope)</li>
-<li>simple 2D shapes</li>
-<li>complex shapes with <code>beginShape()</code>, <code>endShape()</code>, and <code>vertex()</code></li>
-<li>for loops
--- index style (where the for loop variable increments by one)
--- drawing element style (where the for loop variable increments by some amount that is useful to a drawing operation)</li>
-<li>nested for loops</li>
-<li><code>random()</code></li>
-<li><code>noise()</code></li>
-<li><code>if/else</code> conditional statements</li>
-</ul>
-<h4>Module 2: Animation and Movement</h4>
-<ul>
-<li>changing variables with <code>+=</code>, <code>++</code>, etc.</li>
-<li>using <code>noise()</code> with <code>frameCount</code> to fluidly change the output</li>
-<li>opacity/transparency (either in background or stroke/fill to create different effects)</li>
-<li>images
--- textured images with <code>tint()</code> and <code>filter()</code>
--- sprite animations or characters</li>
-<li>transformations
--- <code>translate()</code>
--- <code>rotate()</code>
--- <code>scale()</code></li>
-<li>sinusoidal movement
--- drawing in a circular fashion with <code>sin()</code> and <code>cos()</code>
--- drawing in a spiral fashion with <code>sin()</code> and <code>cos()</code> and a changing radius
--- moving elements in a sine wave fashion with <code>sin()</code> and a changing angle input</li>
-<li>easing
--- smooth changes in position to create a more naturalistic movement (e.g. <code>let easing = 0.01; let x = 100; let targetX = 200; let dx= targetX - x; x = dx * easing;</code>)</li>
-<li>animation loops
--- if/else loops (e.g. loop from 0 to 255 and back <code>let x = 0; x++; if (x&gt;255){x=0;}</code>)
--- if/else loops with &quot;bounce&quot; (e.g. 0-&gt;255-&gt;0);</li>
-<li>&quot;LFO&quot; (low frequency oscillator) modulation of animation loops (a slower loop that modifies the speed of the first loop)</li>
-<li>interactivity
--- from keyboard input (<code>key()</code>, <code>function keyPressed()</code>)
--- from mouse input (<code>mouseX</code>,<code>mouseY</code>, <code>function mousePressed()</code>)</li>
-<li>arrays</li>
-</ul>
-<h3>Project 3: Immersive Virtual Exhibition</h3>
-<p>In this project, we will bring our p5 compositions into the artist-built platform New Art City, an online 3D virtual reality environment. Now, we are not only in time, but in 3D space. Each student will have their own <em>space</em> in our collaborative <em>world</em>. In your <em>space</em>, you are tasked with designing an environment for your work to be viewed. You will need to produce at least one new p5 sketch that is displayed in your space.</p>
-<h4>Considerations</h4>
-<p>How can you make use of this 3D space? Will your space be everyday or fantastical? Will it resemble a gallery, or be otherworldly? How can you use sound or images in order to create a sense of immersion?</p>
-<h4>Requirements</h4>
-<ul>
-<li>You must design your own 3D space using your own assets.</li>
-<li>You can use as many p5 sketches you've made this semester as you like, but you must use at least one new p5 sketch as an asset in your space.</li>
-<li>This new sketch should be a star in your show. It may be a static image, a moving image, or wrapped around a 3D object.</li>
-<li>You may choose to explore &quot;Miss Sammi's Garden&quot; to find ready-made 3D assets you can import into your space.</li>
-<li>You may use sound to create atmosphere in your space.</li>
-</ul>
+<p>All three projects live in one New Art City room, which you open in Week 3. Project 1 fills it with still images, Project 2 adds movement and a 3D scan, and Project 3 adds sound and turns it into a finished world.</p>
+<p>For every project you also hand in a change note of about 100 words. Say what you changed after your draft feedback, then paste one block of your own code and explain in plain language what it does. Name any tutorial or borrowed code in a comment where you use it.</p>
 
 
 </div>

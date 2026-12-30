@@ -45,6 +45,47 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-arduino.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    
+<style>
+  .row table { width: 100%; margin: 1em 0; }
+  .row table th, .row table td { padding: 0.5em; border: 1px solid #dee2e6; vertical-align: top; }
+  html.in-canvas #sidebar,
+  html.in-canvas #mobile-nav-toggle { display: none !important; }
+  html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
+  html.in-canvas .row > .col-sm-6:only-of-type,
+  html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  @media (max-width: 767px) {
+    html.in-canvas .row > .col-sm-6 { width: 100%; }
+  }
+</style>
+<script>
+  (function () {
+    if (window.self === window.top) return;
+    document.documentElement.classList.add("in-canvas");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        if (a.host !== location.host || /\.pdf$/i.test(a.pathname)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    });
+
+    var last = 0;
+    function sendHeight() {
+      var height = Math.max(600, Math.ceil(document.body.getBoundingClientRect().height) + 40);
+      if (Math.abs(height - last) < 10) return;
+      last = height;
+      window.parent.postMessage({ subject: "lti.frameResize", height: height }, "*");
+    }
+    window.addEventListener("load", function () {
+      sendHeight();
+      if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+    });
+  })();
+</script>
+
   </head>
 
     <body>
@@ -81,26 +122,16 @@
               
                
               
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
 
               <li class="mb-1">
-                <a href="/uic/art151/schedule/">
+                <a href="/uic/art151/computational-dialogues/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Schedule
+                 Computational Dialogues
             
              
                  
@@ -115,6 +146,87 @@
                
               
                
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/lectures/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Lectures
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
                
               
@@ -141,39 +253,14 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/presentation/">
+                <a href="/uic/art151/schedule/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Group Presentation
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
+                 Schedule
             
              
                  
@@ -183,6 +270,29 @@
               
               
               
+              
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -298,7 +408,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 6 : Project 1: Generative Drawing Machine
+                    Week 6 : Project 1: Drawing Machine, Installed
             
              
                  
@@ -317,7 +427,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 7 : Interactivity and Conditionals
+                    Week 7 : Animation Loops
             
              
                  
@@ -336,7 +446,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 8 : Transformations and Media
+                    Week 8 : Transformations
             
              
                  
@@ -355,7 +465,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 9 : Motion, Animation, Incrementation
+                    Week 9 : Media
             
              
                  
@@ -374,7 +484,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 10 : Work Week, Presentation + Project 2
+                    Week 10 : Interactivity and Conditionals
             
              
                  
@@ -393,7 +503,26 @@
                     aria-expanded="false"
                   >
                 
-                    Week 11 : Project 2: Animated Tableaus
+                    Week 11 : Project 2: Animated Tableau in Space
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/12/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                    Week 12 : Sound and Music
             
              
                  
@@ -412,7 +541,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 13 : Arrays
+                    Week 13 : Bodies in Virtual Space
             
              
                  
@@ -431,30 +560,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 14 : Project 3 Prep
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/12/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                    Week 12 : Objects
+                    Week 14 : Project 3 Draft
             
              
                  
@@ -473,19 +579,13 @@
                     aria-expanded="false"
                   >
                 
-                    Week 15 : Project 3 - New Art City
+                    Week 15 : Project 3: Immersive World
             
              
                  
                   </button>
                 </a>
               </li>
-              
-               
-              
-               
-              
-               
               
               
             
@@ -515,103 +615,46 @@
 <div class="col-sm-6 order-2">
 
 <div class = "card">
-<h1>Project 3 - New Art City</h1>
+<h1>Project 3: Immersive World</h1>
 
 
+<h3>Project 3: Immersive World</h3>
+<p>Your New Art City room becomes a finished environment, and it opens as part of a joint exhibition with the other section. We are now composing in time, in 3D space, and with sound.</p>
+<h4>Considerations</h4>
+<p>How can you make use of this 3D space? Will it be everyday or fantastical? What kinds of experiences do you want it to promote: playful, mysterious, hype? How can sound and images create a sense of immersion? What should a visitor notice first, and where should they go next?</p>
+<h4>Requirements</h4>
+<ul>
+<li>one new p5 sketch that is the star of the space. It may be a still image, a moving image, or a texture on a 3D object. It should not simply be dropped in.</li>
+<li>a sound piece edited in Audacity from at least three sources, one of them recorded by you</li>
+<li>two placed sounds: one ambient and one positional</li>
+<li>a clear path for the visitor, made with architecture, portals, light or sound</li>
+<li>an artist statement of at least 100 words that names one artist from the lectures and credits every borrowed sound and model</li>
+<li>you are present for critique and participate in others' critique</li>
+</ul>
+<p>You may keep work from Projects 1 and 2 in the room, add more sketches, and use 3D assets from Miss Sammie's Garden, Polycam or other sources.</p>
+<h4>Submission</h4>
+<p>Submit a short proposal first. Then post these to the Project 3 discussion in Canvas:</p>
+<ul>
+<li>the link to your room</li>
+<li>your p5.js URL</li>
+<li>your artist statement and credits</li>
+<li>your change note</li>
+</ul>
+<h4>Resources</h4>
+<ul>
+<li><a href="https://info.newart.city/how-to-build-launch-a-show/">How to build and launch a show in New Art City</a></li>
+<li><a href="https://newart.city/catalog/shape-garden">New Art City's shape garden</a></li>
+<li><a href="http://quaternius.com/">Quaternius, free 3D models</a></li>
+<li><a href="https://freesound.org/">Freesound</a></li>
+</ul>
+<p>For 3D models, download a GLTF or GLB file if you want to keep the texture.</p>
+<h2>Joint opening</h2>
+<p>On Thursday, rooms from both sections open to visit. Go to at least two rooms by people you haven't met.</p>
 
 
 </div>
 
 
-<div class = "card">
-  <h2>Homework</h2>
-
-   
-  <h3>Project 3 - Online Gallery Show</h3>
-  
-  <p>Let&#39;s bring it all together. Create a new artowrk in p5*js and display it in our New Art City space. You are encouraged to use New Art City&#39;s expansive functionality to create an engaging world composed of many different objects composed of textures or images you have made in p5 or from Miss Sammie&#39;s Garden.</p>
-    
-  <h4>requirements</h4>
-  <ol>
-    
-    <li>You need to use at least one image or video from something you have made in p5.js using save() or saveGif().</li>
-    
-    <li>You can work in the LOBBY or in your own space. That is up to you. You will have more freedom in your own space. If you made your own space, you need to have a portal from the lobby to your space and to make that clear and visible to visitors.</li>
-    
-  </ol>
-     
-
-  
-
-   
-</div>
-
-
-<div class = "card">
-  <h3>Examples</h3>
-  
-
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-0', 'p5-code-0')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-0" src="/iframes/src-scripts-introp5-15-1-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-0" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">function setup(){
-    createCanvas(400,400);
-    noLoop();
-}
-
-function draw(){
-    background(220);
-    fill(255,0,0);
-    rect(100,100,200,200);
-    // save(); // unccomment this line to save an image of the canvas every time you run the sketch
-}
-
-
-function mousePressed(){
- //   save(); // OR! this will save an image of the canvas every time you click on the canvas. Useful if you have an animation and you want to save a specific frame.
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-1', 'p5-code-1')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-1" src="/iframes/src-scripts-introp5-15-2-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-1" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 200;
-let y = 200;
-let speed = 1;
-
-function setup(){
-    createCanvas(400,400);
-    //saveGif("mySketch.gif", 3); // uncomment this line to save a gif of your sketch. The first argument is the name of the file, the second is the length of the recording in seconds.
-}
-
-
-function draw(){
-    background(220);
-    fill(255,0,0);
-    rect(x,y,50,50);
-    x+=speed;
-}</code></pre>
-    </div>
-  <script>
-            function toggleP5View(iframeId, codeId) {
-              const iframe = document.getElementById(iframeId);
-              const code = document.getElementById(codeId);
-              if (iframe.style.display === 'none') {
-                iframe.style.display = '';
-                code.style.display = 'none';
-              } else {
-                iframe.style.display = 'none';
-                code.style.display = '';
-                // Trigger Prism.js syntax highlighting
-                if (window.Prism && code.querySelector('code')) {
-                  Prism.highlightElement(code.querySelector('code'));
-                }
-              }
-            }
-          </script>
-
-
-  </div>
 
   
    

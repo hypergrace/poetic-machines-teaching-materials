@@ -45,6 +45,47 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-arduino.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    
+<style>
+  .row table { width: 100%; margin: 1em 0; }
+  .row table th, .row table td { padding: 0.5em; border: 1px solid #dee2e6; vertical-align: top; }
+  html.in-canvas #sidebar,
+  html.in-canvas #mobile-nav-toggle { display: none !important; }
+  html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
+  html.in-canvas .row > .col-sm-6:only-of-type,
+  html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  @media (max-width: 767px) {
+    html.in-canvas .row > .col-sm-6 { width: 100%; }
+  }
+</style>
+<script>
+  (function () {
+    if (window.self === window.top) return;
+    document.documentElement.classList.add("in-canvas");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        if (a.host !== location.host || /\.pdf$/i.test(a.pathname)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    });
+
+    var last = 0;
+    function sendHeight() {
+      var height = Math.max(600, Math.ceil(document.body.getBoundingClientRect().height) + 40);
+      if (Math.abs(height - last) < 10) return;
+      last = height;
+      window.parent.postMessage({ subject: "lti.frameResize", height: height }, "*");
+    }
+    window.addEventListener("load", function () {
+      sendHeight();
+      if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+    });
+  })();
+</script>
+
   </head>
 
     <body>
@@ -81,26 +122,16 @@
               
                
               
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
 
               <li class="mb-1">
-                <a href="/uic/art151/schedule/">
+                <a href="/uic/art151/computational-dialogues/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Schedule
+                 Computational Dialogues
             
              
                  
@@ -115,6 +146,87 @@
                
               
                
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/lectures/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Lectures
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
                
               
@@ -141,39 +253,14 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/presentation/">
+                <a href="/uic/art151/schedule/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Group Presentation
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
+                 Schedule
             
              
                  
@@ -183,6 +270,29 @@
               
               
               
+              
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -298,7 +408,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 6 : Project 1: Generative Drawing Machine
+                    Week 6 : Project 1: Drawing Machine, Installed
             
              
                  
@@ -317,7 +427,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 7 : Interactivity and Conditionals
+                    Week 7 : Animation Loops
             
              
                  
@@ -336,7 +446,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 8 : Transformations and Media
+                    Week 8 : Transformations
             
              
                  
@@ -355,7 +465,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 9 : Motion, Animation, Incrementation
+                    Week 9 : Media
             
              
                  
@@ -374,7 +484,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 10 : Work Week, Presentation + Project 2
+                    Week 10 : Interactivity and Conditionals
             
              
                  
@@ -393,7 +503,26 @@
                     aria-expanded="false"
                   >
                 
-                    Week 11 : Project 2: Animated Tableaus
+                    Week 11 : Project 2: Animated Tableau in Space
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/12/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                    Week 12 : Sound and Music
             
              
                  
@@ -412,7 +541,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 13 : Arrays
+                    Week 13 : Bodies in Virtual Space
             
              
                  
@@ -431,30 +560,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 14 : Project 3 Prep
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/12/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                    Week 12 : Objects
+                    Week 14 : Project 3 Draft
             
              
                  
@@ -473,19 +579,13 @@
                     aria-expanded="false"
                   >
                 
-                    Week 15 : Project 3 - New Art City
+                    Week 15 : Project 3: Immersive World
             
              
                  
                   </button>
                 </a>
               </li>
-              
-               
-              
-               
-              
-               
               
               
             
@@ -596,10 +696,10 @@
   <div class="card-body">
     <div style="display:flex;gap:1em;flex-wrap:wrap;">
       <div style="flex:0 0 auto;">
-        <iframe id="p5code-1793286767907-cco5y5q4w-iframe" src="/iframes/p5code-1793286767907-cco5y5q4w-iframe.html" width="200" height="200" style="border:1px solid #ccc;display:block;"></iframe>
+        <iframe id="p5code-1798666985727-17eincs6d-iframe" src="/iframes/p5code-1798666985727-17eincs6d-iframe.html" width="200" height="200" style="border:1px solid #ccc;display:block;"></iframe>
       </div>
       <div style="flex:1 1 400px;min-width:400px;">
-        <pre id="p5code-1793286767907-cco5y5q4w-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">function setup() {
+        <pre id="p5code-1798666985727-17eincs6d-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">function setup() {
   createCanvas(200, 200);
   background(220);
 <p>circle(50,100,30);
@@ -619,10 +719,10 @@ circle(150,100,30);
   <div class="card-body">
     <div style="display:flex;gap:1em;flex-wrap:wrap;">
       <div style="flex:0 0 auto;">
-        <iframe id="p5code-1793286767910-jtscuhown-iframe" src="/iframes/p5code-1793286767910-jtscuhown-iframe.html" width="200" height="200" style="border:1px solid #ccc;display:block;"></iframe>
+        <iframe id="p5code-1798666985732-0fa6qjmkb-iframe" src="/iframes/p5code-1798666985732-0fa6qjmkb-iframe.html" width="200" height="200" style="border:1px solid #ccc;display:block;"></iframe>
       </div>
       <div style="flex:1 1 400px;min-width:400px;">
-        <pre id="p5code-1793286767910-jtscuhown-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 100;
+        <pre id="p5code-1798666985732-0fa6qjmkb-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 100;
 <p>function setup() {
 createCanvas(200, 200);
 background(220);</p>
@@ -640,10 +740,10 @@ circle(150,y,30);
   <div class="card-body">
     <div style="display:flex;gap:1em;flex-wrap:wrap;">
       <div style="flex:0 0 auto;">
-        <iframe id="p5code-1793286767914-oqsv01v2b-iframe" src="/iframes/p5code-1793286767914-oqsv01v2b-iframe.html" width="400" height="200" style="border:1px solid #ccc;display:block;"></iframe>
+        <iframe id="p5code-1798666985734-fuogoaf35-iframe" src="/iframes/p5code-1798666985734-fuogoaf35-iframe.html" width="400" height="200" style="border:1px solid #ccc;display:block;"></iframe>
       </div>
       <div style="flex:1 1 400px;min-width:400px;">
-        <pre id="p5code-1793286767914-oqsv01v2b-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 100;
+        <pre id="p5code-1798666985734-fuogoaf35-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 100;
 <p>function setup() {
 createCanvas(400, 200);
 background(220);</p>
@@ -661,10 +761,10 @@ circle(150,y+10,30);
   <div class="card-body">
     <div style="display:flex;gap:1em;flex-wrap:wrap;">
       <div style="flex:0 0 auto;">
-        <iframe id="p5code-1793286767914-pp5kfwkfr-iframe" src="/iframes/p5code-1793286767914-pp5kfwkfr-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
+        <iframe id="p5code-1798666985735-dmy8nhb82-iframe" src="/iframes/p5code-1798666985735-dmy8nhb82-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
       </div>
       <div style="flex:1 1 400px;min-width:400px;">
-        <pre id="p5code-1793286767914-pp5kfwkfr-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 60;
+        <pre id="p5code-1798666985735-dmy8nhb82-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 60;
 <p>function setup() {
 createCanvas(400, 400);
 background(220);</p>
@@ -702,10 +802,10 @@ circle(150,y+10,30);
   <div class="card-body">
     <div style="display:flex;gap:1em;flex-wrap:wrap;">
       <div style="flex:0 0 auto;">
-        <iframe id="p5code-1793286767916-pw1iintrk-iframe" src="/iframes/p5code-1793286767916-pw1iintrk-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
+        <iframe id="p5code-1798666985735-k1jsu14r8-iframe" src="/iframes/p5code-1798666985735-k1jsu14r8-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
       </div>
       <div style="flex:1 1 400px;min-width:400px;">
-        <pre id="p5code-1793286767916-pw1iintrk-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 60; // y pos of circle
+        <pre id="p5code-1798666985735-k1jsu14r8-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 60; // y pos of circle
 let x = 50; // x pos of circle
 let yOffset = 80; // y positional difference between circles
 let d = 30; // diameter of the circle
@@ -763,10 +863,10 @@ circle(x,y,d)</p>
   <div class="card-body">
     <div style="display:flex;gap:1em;flex-wrap:wrap;">
       <div style="flex:0 0 auto;">
-        <iframe id="p5code-1793286767918-yjw20xvje-iframe" src="/iframes/p5code-1793286767918-yjw20xvje-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
+        <iframe id="p5code-1798666985735-vwux4ntjj-iframe" src="/iframes/p5code-1798666985735-vwux4ntjj-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
       </div>
       <div style="flex:1 1 400px;min-width:400px;">
-        <pre id="p5code-1793286767918-yjw20xvje-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 60; // y pos of circle
+        <pre id="p5code-1798666985735-vwux4ntjj-code" class="language-javascript" style="background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;height:100%;white-space:pre;"><code class="language-javascript">let y = 60; // y pos of circle
 let x = 50; // x pos of circle
 let yOffset = 80; // y positional difference between circles
 let d = 30; // diameter of the circle
@@ -781,6 +881,17 @@ circle(x,y,d);
 </div></p>
   </div>
 </div>
+<h2>New Art City lab 1</h2>
+<p>On Thursday you open your own room in <a href="https://newart.city/">New Art City</a>, an artist-built platform for 3D virtual exhibitions. You will keep building this same room all semester.</p>
+<ol>
+<li>Join our class world with the signup link in Canvas.</li>
+<li>Open your room and give it a name.</li>
+<li>Practice moving through it as a visitor.</li>
+<li>Save your self-portrait as an image and hang it in the room.</li>
+<li>Move it, resize it and walk around it. Where should a visitor stand to see it best?</li>
+</ol>
+<p>Images larger than 1920 x 1080 are scaled down, so export at that size or smaller. If you get stuck, see New Art City's guide to <a href="https://info.newart.city/how-to-build-launch-a-show/">building a show</a>.</p>
+
 
 </div>
 
@@ -789,9 +900,11 @@ circle(x,y,d);
   <h2>Homework</h2>
 
    
-  <h3>Coding Sketch: For Loop Remixes</h3>
+  <h3>Assignment: For Loop Remix</h3>
   
   <p>Remix the for loop examples in the book (ex. 4-5 through 4-9) to create something original. See how you can incorporate color, strokeWeight(), and different shapes from the previous week.</p>
+  
+  <p>Post it to this week&#39;s Canvas discussion with your group number, your p5.js link, a screenshot and one sentence about a choice you made.</p>
        
 
   <h3>Readings</h3>

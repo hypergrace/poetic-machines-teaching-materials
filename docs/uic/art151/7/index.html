@@ -45,6 +45,47 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-cpp.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-arduino.min.js"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-javascript.min.js"></script>
+    
+<style>
+  .row table { width: 100%; margin: 1em 0; }
+  .row table th, .row table td { padding: 0.5em; border: 1px solid #dee2e6; vertical-align: top; }
+  html.in-canvas #sidebar,
+  html.in-canvas #mobile-nav-toggle { display: none !important; }
+  html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
+  html.in-canvas .row > .col-sm-6:only-of-type,
+  html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  @media (max-width: 767px) {
+    html.in-canvas .row > .col-sm-6 { width: 100%; }
+  }
+</style>
+<script>
+  (function () {
+    if (window.self === window.top) return;
+    document.documentElement.classList.add("in-canvas");
+
+    document.addEventListener("DOMContentLoaded", function () {
+      document.querySelectorAll("a[href]").forEach(function (a) {
+        if (a.host !== location.host || /\.pdf$/i.test(a.pathname)) {
+          a.target = "_blank";
+          a.rel = "noopener";
+        }
+      });
+    });
+
+    var last = 0;
+    function sendHeight() {
+      var height = Math.max(600, Math.ceil(document.body.getBoundingClientRect().height) + 40);
+      if (Math.abs(height - last) < 10) return;
+      last = height;
+      window.parent.postMessage({ subject: "lti.frameResize", height: height }, "*");
+    }
+    window.addEventListener("load", function () {
+      sendHeight();
+      if (window.ResizeObserver) new ResizeObserver(sendHeight).observe(document.body);
+    });
+  })();
+</script>
+
   </head>
 
     <body>
@@ -81,26 +122,16 @@
               
                
               
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
 
               <li class="mb-1">
-                <a href="/uic/art151/schedule/">
+                <a href="/uic/art151/computational-dialogues/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Schedule
+                 Computational Dialogues
             
              
                  
@@ -115,6 +146,87 @@
                
               
                
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/lectures/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Lectures
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
                
               
@@ -141,39 +253,14 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/presentation/">
+                <a href="/uic/art151/schedule/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
                     style="text-align: left"
                     aria-expanded="false"
                   >
                 
-                 Group Presentation
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
+                 Schedule
             
              
                  
@@ -183,6 +270,29 @@
               
               
               
+              
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -298,7 +408,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 6 : Project 1: Generative Drawing Machine
+                    Week 6 : Project 1: Drawing Machine, Installed
             
              
                  
@@ -317,7 +427,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 7 : Interactivity and Conditionals
+                    Week 7 : Animation Loops
             
              
                  
@@ -336,7 +446,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 8 : Transformations and Media
+                    Week 8 : Transformations
             
              
                  
@@ -355,7 +465,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 9 : Motion, Animation, Incrementation
+                    Week 9 : Media
             
              
                  
@@ -374,7 +484,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 10 : Work Week, Presentation + Project 2
+                    Week 10 : Interactivity and Conditionals
             
              
                  
@@ -393,7 +503,26 @@
                     aria-expanded="false"
                   >
                 
-                    Week 11 : Project 2: Animated Tableaus
+                    Week 11 : Project 2: Animated Tableau in Space
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/12/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                    Week 12 : Sound and Music
             
              
                  
@@ -412,7 +541,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 13 : Arrays
+                    Week 13 : Bodies in Virtual Space
             
              
                  
@@ -431,30 +560,7 @@
                     aria-expanded="false"
                   >
                 
-                    Week 14 : Project 3 Prep
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/12/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                    Week 12 : Objects
+                    Week 14 : Project 3 Draft
             
              
                  
@@ -473,19 +579,13 @@
                     aria-expanded="false"
                   >
                 
-                    Week 15 : Project 3 - New Art City
+                    Week 15 : Project 3: Immersive World
             
              
                  
                   </button>
                 </a>
               </li>
-              
-               
-              
-               
-              
-               
               
               
             
@@ -499,6 +599,16 @@
   <div class="card-header">Key Concepts:</div>
   <ul class="list-group list-group-flush">
     
+    <li class="list-group-item">animation loops</li>
+    
+    <li class="list-group-item">opacity</li>
+    
+    <li class="list-group-item">radians / degrees</li>
+    
+    <li class="list-group-item">trigonometry</li>
+    
+    <li class="list-group-item">accumulation and changing</li>
+    
   </ul>
   
   <div class="card-header">Coding Components:</div>
@@ -506,50 +616,32 @@
   <ul class="list-group">
        
 
-    <a href="https://p5js.org/reference/p5/translate">
-      <li class="list-group-item">translate</li>
+    <a href="https://p5js.org/reference/p5/frameCount">
+      <li class="list-group-item">frameCount</li>
     </a>
 
         
 
-    <a href="https://p5js.org/reference/p5/rotate">
-      <li class="list-group-item">rotate</li>
+    <a href="https://p5js.org/reference/p5/sin">
+      <li class="list-group-item">sin</li>
     </a>
 
         
 
-    <a href="https://p5js.org/reference/p5/scale">
-      <li class="list-group-item">scale</li>
+    <a href="https://p5js.org/reference/p5/cos">
+      <li class="list-group-item">cos</li>
     </a>
 
         
 
-    <a href="https://p5js.org/reference/p5/degreeMode">
-      <li class="list-group-item">degreeMode</li>
+    <a href="https://p5js.org/reference/p5/radians">
+      <li class="list-group-item">radians</li>
     </a>
 
         
 
-    <a href="https://p5js.org/reference/p5/rectMode">
-      <li class="list-group-item">rectMode</li>
-    </a>
-
-        
-
-    <a href="https://p5js.org/reference/p5/ellipseMode">
-      <li class="list-group-item">ellipseMode</li>
-    </a>
-
-        
-
-    <a href="https://p5js.org/reference/p5/push">
-      <li class="list-group-item">push</li>
-    </a>
-
-        
-
-    <a href="https://p5js.org/reference/p5/pop">
-      <li class="list-group-item">pop</li>
+    <a href="https://p5js.org/reference/p5/map">
+      <li class="list-group-item">map</li>
     </a>
 
      
@@ -565,9 +657,35 @@
 <div class="col-sm-6 order-2">
 
 <div class = "card">
-<h1>Interactivity and Conditionals</h1>
+<h1>Animation Loops</h1>
 
 
+<p>In Module 1, a <code>for loop</code> repeated a shape across space. Now <code>draw()</code> repeats across time. It runs about 60 times a second, so if a variable changes a little on every frame, we see movement.</p>
+<p>An <strong>animation loop</strong> is a variable that changes, reaches a limit and starts over. The examples below show four kinds:</p>
+<ul>
+<li><strong>Loop.</strong> Count up, then jump back to the start: <code>if (x &gt; width) { x = 0; }</code></li>
+<li><strong>Bounce.</strong> Count up, then turn around: <code>if (x &gt; width || x &lt; 0) { speed = speed * -1; }</code></li>
+<li><strong>Wave.</strong> Use <code>sin(frameCount * 0.05)</code> to swing smoothly between -1 and 1.</li>
+<li><strong>Circle.</strong> Use <code>cos()</code> for x and <code>sin()</code> for y, with the same angle.</li>
+</ul>
+<br>
+<div class="card" style="margin:2em 0;padding:2em;background:#f8f9fa;border:2px solid #dee2e6;">
+  <div style="font-size:1.5em;text-align:center;line-height:1.6;">
+    <p>Put your speeds and limits in variables at the top of the sketch. They are the control panel for time.</p>
+  </div>
+</div>
+<br>
+<p>Look again at the drifting circles from the <a href="/uic/art151/ai-ethics/">AI ethics module</a>. You now know enough to read every line of its movement.</p>
+<h2>Polycam lab</h2>
+<p>On Thursday you scan something real and bring it into your New Art City room. Watch the lab video in Canvas first, and bring a phone with <a href="https://poly.cam/">Polycam</a> installed. If your phone can't scan, pair up.</p>
+<ol>
+<li><strong>Choose an object.</strong> Matte, detailed things scan well. Shiny, clear or very thin things don't.</li>
+<li><strong>Capture it.</strong> Use even light. Walk all the way around it slowly, and overlap your photos.</li>
+<li><strong>Clean it up.</strong> Crop out the table and the floor.</li>
+<li><strong>Export it</strong> as GLTF or GLB so it keeps its texture. Aim for 10 MB or less and under 10,000 polygons.</li>
+<li><strong>Place it</strong> in your room. Try it at real size, then far too big.</li>
+</ol>
+<p>Polycam's free plan limits how many photo captures you can make, so plan your scans. A scan carries real textures and wear, and also digital glitches. Keep the glitches you like. Don't use Polycam's AI generation tools for this course.</p>
 
 
 </div>
@@ -577,41 +695,12 @@
   <h2>Homework</h2>
 
    
-  <h3>Week 7 Coding Sketch</h3>
+  <h3>Assignment: Animation Loops</h3>
   
-  <p>Create an interface with a &quot;button&quot; or some clickable square or circle.</p>
+  <p>Make a sketch with at least two animation loops that run at different speeds. At least one should bounce or use sin() or cos(). Move a figure, a shape or a whole pattern.</p>
   
-  <p>this is not the &quot;button&quot; feature in p5*js -- don&#39;t use that reference material. Instead you will draw a shape (Use square, circle, triangle, or rectangle. Irregular shapes are not recommended!) that will serve as your button. Use an if/else statement to change the color of the button if your mouse is on top of the shape.</p>
-  
-  <p>Create a second color change if the mouse is pressed using the system variable mouseIsPressed and the else if constructor.</p>
-  
-  <p>Bonus. Use a second if/else statement to change the color of the background when the mouse is in a certain region of the canvas.</p>
-   
-  <div class="row">
-    
-    <div class="col-sm-4">
-      <a href="/assets/img/button1.png">
-        <img src="/assets/img/button1.png" class="img-thumbnail" />
-      </a>
-    </div>
-    
-    <div class="col-sm-4">
-      <a href="/assets/img/button2.png">
-        <img src="/assets/img/button2.png" class="img-thumbnail" />
-      </a>
-    </div>
-    
-  </div>
-    
-  <h4>tips</h4>
-  <ol>
-    
-    <li>In order for our program to know if our mouse is over our shape button, we will need to use mouseX, mouseY to input our mouse coordinates. We will also need to test to see if our mouse coordinates fall inside the coordinates of our shape. This will vary based on whether you choose a rectangle or a circle for your button. Check out the examples in the book for how to calculate these using 1) &gt;, &lt;, &amp;&amp; logical operators inside an if statement in rectangles, or 2) the dist() function in circles.</li>
-    
-    <li>Use variables to define your colors ahead of time. Use a color picker app to get a color palette from a favorite site or artwork, or use a palette generator app. Be sure you are referencing colors correctly in either RGB or Hexcode.</li>
-    
-  </ol>
-    
+  <p>Post it to this week&#39;s Canvas discussion with your group number, your p5.js link, a screenshot and one sentence about a choice you made.</p>
+       
 
   <h3>Readings</h3>
   <div class="row">
@@ -629,9 +718,9 @@
             <div class="card-body">
               <h5 class="card-title">Make: Getting Started with p5*js</h5>
               <p class="card-text">
-                Chapters 5. Response
+                Chapters 7. Motion
               </p>
-              <p class="card-text">by Lauren McCarthy, Casey Reas, Ben Fry</p>
+              <p class="card-text">by </p>
               
             </div>
             </a>
@@ -656,66 +745,51 @@
 
     <div class="p5-block" style="margin-bottom:2em;">
       <button onclick="toggleP5View('p5-iframe-0', 'p5-code-0')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-0" src="/iframes/src-scripts-introp5-7-1-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-0" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 200;
-let y = 200;
-let w = 200;
-let r = w / 2;
+      <iframe id="p5-iframe-0" src="/iframes/src-scripts-art151-animation-1-loop-iframe.html" width="400" height="200" style="border:1px solid #ccc;display:block;"></iframe>
+      <pre id="p5-code-0" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">// LOOP: count up, then jump back to the start
+let x = 0;
+let speed = 2;
+let d = 50;
 
 function setup() {
-  createCanvas(400, 400);
+  createCanvas(400, 200);
+  noStroke();
 }
 
 function draw() {
-  background(220);
+  background(20, 30, 60);
+  fill(255, 180, 90);
+  circle(x, height / 2, d);
 
-  let d = dist(mouseX, mouseY, x, y);
-
-  if (d &lt; r) {
-    fill("blue");
-  } else {
-    fill("red");
+  x = x + speed;
+  if (x &gt; width + d / 2) {
+    x = -d / 2; // start again just off the left edge
   }
-
-  circle(x, y, w);
-  strokeWeight(2);
-  point(x, y);
-  line(mouseX, mouseY, x, y);
 }
 </code></pre>
     </div>
   
     <div class="p5-block" style="margin-bottom:2em;">
       <button onclick="toggleP5View('p5-iframe-1', 'p5-code-1')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-1" src="/iframes/src-scripts-introp5-7-10-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-1" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let px = 0;
-let py = 0; // declare both in one line
-let counter = 0; // keep track of number of frames
-let counterLimit = 400; // number of frames (~30 per second) before clearing out canvas
+      <iframe id="p5-iframe-1" src="/iframes/src-scripts-art151-animation-2-bounce-iframe.html" width="400" height="200" style="border:1px solid #ccc;display:block;"></iframe>
+      <pre id="p5-code-1" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">// BOUNCE: count up, then turn around
+let x = 100;
+let speed = 3;
+let d = 50;
 
-// setup runs once when you hit play
 function setup() {
-  createCanvas(400, 400);
-  background(150, 100, 100);
+  createCanvas(400, 200);
+  noStroke();
 }
 
-// runs continuously thereafter
 function draw() {
-  background(150, 100, 100, 10); // r,g,b,a (alpha, which means opacity)
-  // 1. draw with current mouse state
-  line(mouseX, mouseY, px, py);
-  // 2. then we store previous mouse state for the next frame
-  px = mouseX; // previous mouse X state
-  py = mouseY; // previous mouse Y state
+  background(20, 30, 60);
+  fill(120, 220, 200);
+  circle(x, height / 2, d);
 
-  // counter is a little loop between 0 and 100
-  counter++;
-
-  if (counter &gt; counterLimit) {
-    // clear canvas
-    background(150, 100, 100);
-    // reset the counter
-    counter = 0;
+  x = x + speed;
+  if (x &gt; width - d / 2 || x &lt; d / 2) {
+    speed = speed * -1; // change direction
   }
 }
 </code></pre>
@@ -723,48 +797,24 @@ function draw() {
   
     <div class="p5-block" style="margin-bottom:2em;">
       <button onclick="toggleP5View('p5-iframe-2', 'p5-code-2')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-2" src="/iframes/src-scripts-introp5-7-11-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-2" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let px = 0;
-let py = 0; // declare both in one line
-let counter = 0; // keep track of number of frames
-let counterLimit = 100; // number of frames (~30 per second) before clearing out canvas
+      <iframe id="p5-iframe-2" src="/iframes/src-scripts-art151-animation-3-wave-iframe.html" width="400" height="200" style="border:1px solid #ccc;display:block;"></iframe>
+      <pre id="p5-code-2" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">// WAVE: sin() swings smoothly between -1 and 1
+let waveSpeed = 0.03;
+let waveHeight = 60;
+let spacing = 20;
 
-// setup runs once when you hit play
 function setup() {
-  createCanvas(400, 400);
-  background(150, 100, 100);
+  createCanvas(400, 200);
+  noStroke();
 }
 
-// runs continuously thereafter
 function draw() {
-  background(150, 100, 100, 10); // r,g,b,a (alpha, which means opacity)
-  // 1. draw with current mouse state
-  line(mouseX, mouseY, px, py);
+  background(20, 30, 60);
+  fill(255, 120, 160);
 
-  let d = dist(mouseX, mouseY, px, py); // distance between current and previous mouse state
-
-  // 2. then we store previous mouse state for the next frame
-  px = mouseX; // previous mouse X state
-  py = mouseY; // previous mouse Y state
-
-  // distance to sw mapping
-  let sw = map(d, 0, 20, 20, 0); // map() with extrapolate beyond the output range
-  sw = constrain(sw, 1, 100);
-  strokeWeight(sw);
-
-  // sensistive to movement
-  if (d == 0) {
-    // counter is a little loop between 0 and 100
-    counter++;
-  } else {
-    counter = 0;
-  }
-
-  if (counter &gt; counterLimit) {
-    // clear canvas
-    background(150, 100, 100);
-    // reset the counter
-    counter = 0;
+  for (let x = spacing / 2; x &lt; width; x += spacing) {
+    let y = height / 2 + sin(frameCount * waveSpeed + x * 0.02) * waveHeight;
+    circle(x, y, 14);
   }
 }
 </code></pre>
@@ -772,615 +822,27 @@ function draw() {
   
     <div class="p5-block" style="margin-bottom:2em;">
       <button onclick="toggleP5View('p5-iframe-3', 'p5-code-3')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-3" src="/iframes/src-scripts-introp5-7-12-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-3" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let mummyImg; // placeholder for our image
-
-// gamestate variable
-let gameOver = false; // false by default, will be triggered to true by losing conditions
-
-// mummy position
-let x = 0;
-let y = 0;
-
-let easing = 0.05; // speed with which p5 minimizes the distance between the target (mouseX) and the current X position
-
-let playerD = 40; // player diameter
-
-// stagger code that needs to run before setup
-function preload() {
-  mummyImg = loadImage("/assets/p5img/mummy.png");
-}
-
-// setup runs once when you hit play
-function setup() {
-  createCanvas(400, 400);
-  background(150, 100, 100);
-
-  x = random(width);
-  y = random(height);
-}
-
-// runs continuously thereafter
-function draw() {
-  if (gameOver == true) {
-    background("red");
-    text("game over", width / 2, height / 2);
-    noLoop();
-  } else {
-    background(150, 100, 100);
-  }
-
-  // draw my character
-  circle(mouseX, mouseY, playerD);
-
-  let xDiff = mouseX - x;
-  x += xDiff * easing;
-
-  let yDiff = mouseY - y;
-  y += yDiff * easing;
-
-  // draw mummy character
-  image(mummyImg, x, y, 20, 20); // image variable, top left corner x and y and then width and height
-
-  let d = dist(mouseX, mouseY, x, y);
-
-  // if the distance between the player and the mummy is less than the radius of the player, then trigger game over state
-  if (d &lt; playerD / 2) {
-    gameOver = true;
-  }
-}
-
-function mousePressed() {
-  gameOver = false;
-  loop();
-  background(150, 100, 100);
-  x = random(width);
-  y = random(height);
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-4', 'p5-code-4')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-4" src="/iframes/src-scripts-introp5-7-13-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-4" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let r = 100;
-// thi runs onces
-function setup() {
-  createCanvas(400, 400);
-  background(0);
-  console.log("setup");
-  
-}
-// this runs continuously 
-function draw() {
-  background(0,10);
-  stroke(r,0,200);
-  
- 
-  let d = dist(mouseX,mouseY,pmouseX,pmouseY);
-  
-  let w = map(d,0,70,0,30);
-  
-  strokeWeight(w);
- console.log("draw");
- 
-}
-
-function mousePressed(){
- r = random(0,255);
-  console.log("pressed");
-}
-
-function mouseDragged(){
-  
-   line(mouseX,mouseY,pmouseX,pmouseY);
-  console.log("dragged");
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-5', 'p5-code-5')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-5" src="/iframes/src-scripts-introp5-7-14-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-5" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 200;
-let y = 200;
-
-let speed = 2;
+      <iframe id="p5-iframe-3" src="/iframes/src-scripts-art151-animation-4-circle-two-speeds-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
+      <pre id="p5-code-3" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">// CIRCLE: cos() for x and sin() for y, with the same angle
+// A second, slower loop changes the size of the orbit
+let orbitSpeed = 0.04;
+let sizeSpeed = 0.01;
 
 function setup() {
   createCanvas(400, 400);
-  
-}
-
-function draw() {
-background(0,10);
-let l = keyIsDown(LEFT_ARROW);
-
-let r = keyIsDown(RIGHT_ARROW);
-  
-  if (l === true){
-    x-= speed;
-  }
-  
-  if(r === true){
-    x+= speed;
-  }
-  
-  
-  let up = keyIsDown(UP_ARROW);
-
-let down = keyIsDown(DOWN_ARROW);
-  
-  if (up=== true){
-    y-=speed;
-  }
-  
-  if(down === true){
-    y+=speed;
-  }
-  
-  
-  if(y&gt;200){
-   background("red");
-    text("game over! press any key to restart",x,y);
-    noLoop();
-  }
-
-  
-  circle(x,y,20);
- 
-
-}
-
-function keyPressed(){
-  loop();
-}
-
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-6', 'p5-code-6')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-6" src="/iframes/src-scripts-introp5-7-15-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-6" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 250;
-let y = 125;
-let w = 125;
-let h = 70;
-
-function setup() {
-  createCanvas(400, 400);
-}
-
-function draw() {
-  background(220);
-  
-
-  let hover = false;
-    
-  if(mouseY&gt;y && mouseY&lt;y+h && mouseX&gt;x && mouseX &lt; x + w){
-    hover = true;
-  }
-  else {
-    hover = false;
-  }
-  
-  
-  
-  // button functionality
-  if(hover && mouseIsPressed){
-    stroke("blue");
-    fill("purple");
-  }
-  else if (hover){
-    stroke("black")
-    fill("green"); 
-  }
-  else {
-    stroke("black");
-    noFill();
-  }
-  
-  rect(x,y,w,h);
-  
-    stroke("black");
-  fill("white");
-  circle(mouseX,mouseY,5);
-  
-  
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-7', 'p5-code-7')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-7" src="/iframes/src-scripts-introp5-7-16-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-7" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 250;
-let y = 125;
-let w = 125;
-let h = 70;
-
-function setup() {
-  createCanvas(400, 400);
-}
-
-function draw() {
-  background(220);
-  
-
-  let hover = false;
-    
-  if(mouseY&gt;y && mouseY&lt;y+h && mouseX&gt;x && mouseX &lt; x + w){
-    hover = true;
-  }
-  else {
-    hover = false;
-  }
-  
-  
-  
-  // button functionality
-  if(hover && mouseIsPressed){
-    stroke("blue");
-    fill("purple");
-  }
-  else if (hover){
-    stroke("black")
-    fill("green"); 
-  }
-  else {
-    stroke("black");
-    noFill();
-  }
-  
-  rect(x,y,w,h);
-  
-    stroke("black");
-  fill("white");
-  circle(mouseX,mouseY,5);
-  
-  
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-8', 'p5-code-8')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-8" src="/iframes/src-scripts-introp5-7-17-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-8" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 250;
-let y = 125;
-let w = 125;
-let r = w/2;
-
-function setup() {
-  createCanvas(400, 400);
-}
-
-function draw() {
-  background(220);
-  
-
-  let hover = false;
-
-   let d = dist(mouseX,mouseY,x,y);
-   console.log(d, r);
-  
-  if(d &lt; r){
-    hover = true;
-  }
-  else {
-    hover = false;
-    
-  }
-  
-  // button functionality
-  if(hover && mouseIsPressed){
-    stroke("blue");
-    fill("purple");
-  }
-  else if (hover){
-    stroke("black")
-    fill("green"); 
-  }
-  else {
-    stroke("black");
-    noFill();
-  }
-  
-  circle(x,y,w);
-  
-    stroke("black");
-  fill("white");
-  circle(mouseX,mouseY,5);
-  
-  
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-9', 'p5-code-9')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-9" src="/iframes/src-scripts-introp5-7-18-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-9" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 200;
-let y = 200;
-
-let targetX = 200;
-let targetY = 200;
-
-let speed = 2;
-
-let lerpV = 0.01;
-
-function setup() {
-  createCanvas(400, 400);
-}
-
-function draw() {
-  background(220);
-  
-  for(let h = 0; h&lt;height;h+=10){
-    line(0,h,x,y);
-    line(width,h,x,y);
-  }
-  circle(targetX,targetY,20);
-  
-  x = lerp(x,targetX,lerpV);
-  y = lerp(y,targetY,lerpV);
-  if(keyIsDown(DOWN_ARROW)){
-    targetY+=speed;
-  }
-   if(keyIsDown(UP_ARROW)){
-    targetY-=speed;
-  }
-   if(keyIsDown(LEFT_ARROW)){
-    targetX-=speed;
-  }
-   if(keyIsDown(RIGHT_ARROW)){
-    targetX+=speed;
-  }
-  
-}</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-10', 'p5-code-10')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-10" src="/iframes/src-scripts-introp5-7-2-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-10" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 200;
-
-let y = 200;
-let w = 100;
-let h = 50;
-let score = 0;
-
-function setup() {
-  createCanvas(400, 400);
-}
-
-function draw() {
-  background(220);
-  let hover = mouseX &gt; x && mouseX &lt; x + w && mouseY &gt; y && mouseY &lt; y + h;
-
-  if (hover && mouseIsPressed) {
-    fill("blue");
-    x = random(width);
-    y = random(height);
-    score++;
-    console.log("score " + score);
-  } else if (hover) {
-    fill("green");
-  } else {
-    fill("red");
-  }
-
-  rect(x, y, w, h);
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-11', 'p5-code-11')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-11" src="/iframes/src-scripts-introp5-7-3-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-11" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let w = 50; // the diameter of the cricle. half the diameter = radius
-
-function setup() {
-  createCanvas(400, 400);
+  background(20, 30, 60);
   noStroke();
 }
 
 function draw() {
-  background(220);
+  background(20, 30, 60, 12); // low opacity leaves a trail
 
-  circle(200, 200, w);
-  // use the system variable mouseIsPressed in order to return a true/false data (BOOLEAN) variable true or false. off or on, 0 + 1 ,
+  let radius = 100 + sin(frameCount * sizeSpeed) * 60;
+  let x = width / 2 + cos(frameCount * orbitSpeed) * radius;
+  let y = height / 2 + sin(frameCount * orbitSpeed) * radius;
 
-  let d = dist(200, 200, mouseX, mouseY);
-  let hover = d &lt; w / 2;
-  if (hover == true && mouseIsPressed) {
-    fill("magenta"); // button press behavior
-  } else if (hover && mouseIsPressed == false) {
-    fill("red");
-  } else {
-    fill("blue"); // default behavior
-  }
-
-  //  print(mouseX, mouseY);
-}
-
-// 1. default behavior -- for IF the mouse is NOT over the circle AND it is NOT clicked.
-
-// 2. hover behavior for IF the the mouse is over the circle AND it IS NOT clicked
-
-// 3. button press behavior for IF Fthe mouse is over the cricle AND it IS clicked
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-12', 'p5-code-12')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-12" src="/iframes/src-scripts-introp5-7-4-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-12" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 100;
-let y = 100;
-let w = 100; // width of circle is its diameter
-let h = 200;
-let r = w / 2; // radius is width / 2
-
-function setup() {
-  createCanvas(400, 400);
-  noStroke();
-}
-
-function draw() {
-  background(220);
-
-  let hover = mouseX &gt; x && mouseX &lt; x + w && mouseY &gt; y && mouseY &lt; y + h; // TRUE if the distance between mouse and circle center is less that the circle's radius
-
-  if (hover && mouseIsPressed) {
-    fill("green"); // special behavior, hover AND pressed behavior!
-  } else if (hover && mouseIsPressed == false) {
-    fill("purple"); // hover NOT pressed
-  } else {
-    fill("blue"); // default behavior! if not pressed AND not hover
-  }
-
-  rect(x, y, w, h);
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-13', 'p5-code-13')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-13" src="/iframes/src-scripts-introp5-7-6-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-13" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">const w = 150;
-const h = 200;
-const x = 100;
-const y = 100;
-
-function setup() {
-  createCanvas(400, 400);
-  noStroke();
-  fill(0);
-}
-
-function draw() {
-  // check for hover over rectangle
-  let hover = mouseX &gt; x && mouseX &lt; x + w && mouseY &gt; y && mouseY &lt; y + h;
-
-  if (hover === true && mouseIsPressed === true) {
-    background(34, 12, 100);
-    fill(100, 32, 64);
-  } else if (hover === true) {
-    background(34, 12, 100);
-    fill(255);
-  } else {
-    background(100, 32, 64);
-    fill(34, 12, 100);
-  }
-
-  rect(x, y, w, h);
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-14', 'p5-code-14')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-14" src="/iframes/src-scripts-introp5-7-7-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-14" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">const r = 100;
-const x = 300;
-const y = 100;
-
-function setup() {
-  createCanvas(400, 400);
-  noStroke();
-  fill(0);
-}
-
-function draw() {
-  let distance = dist(x, y, mouseX, mouseY);
-
-  let hover = distance &lt; r;
-
-  if (hover === true && mouseIsPressed === true) {
-    background(34, 12, 100);
-    fill(100, 32, 64);
-  } else if (hover === true) {
-    background(34, 12, 100);
-    fill(255);
-  } else {
-    background(100, 32, 64);
-    fill(34, 12, 100);
-  }
-
-  circle(x, y, r * 2);
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-15', 'p5-code-15')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-15" src="/iframes/src-scripts-introp5-7-8-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-15" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">let x = 0;
-let y = 0;
-let easing = 0.2;
-let px = 0;
-let py = 0;
-
-function setup() {
-  createCanvas(400, 400);
-  background(0);
-  stroke(255);
-  strokeWeight(10);
-  fill(255, 150); // 2 values: 1st greyscale, 2nd opacity/transparency
-}
-
-function draw() {
-  if (mouseX &gt; 266) {
-    stroke(0, 200, 100);
-  } else if (mouseX &gt; 133) {
-    stroke(150, 23, 10);
-  } else {
-    stroke(255);
-  }
-
-  if (mouseIsPressed === true) {
-    background(0);
-  }
-
-  let destX = mouseX;
-  let destY = mouseY;
-  x += (destX - x) * easing;
-  y += (destY - y) * easing;
-
-  // slower is heavier weight and faster is lighter weight
-  let distance = dist(x, y, px, py); // in terms of pixels 0-400
-  let weight = map(distance, 0, 20, 1, 30, true); //strokeWeight -- pixels
-
-  strokeWeight(weight);
-
-  line(x, y, px, py); //x1,y1,x2,y2
-
-  py = y;
-  px = x;
-}
-</code></pre>
-    </div>
-  
-    <div class="p5-block" style="margin-bottom:2em;">
-      <button onclick="toggleP5View('p5-iframe-16', 'p5-code-16')" style="display:block;margin-bottom:1em;padding:0.5em 1em;background:#007bff;color:#fff;border:none;border-radius:4px;cursor:pointer;">Toggle Code/Result</button>
-      <iframe id="p5-iframe-16" src="/iframes/src-scripts-introp5-7-9-iframe.html" width="400" height="400" style="border:1px solid #ccc;display:block;"></iframe>
-      <pre id="p5-code-16" class="language-javascript" style="display:none;background:#f5f5f5 !important;color:#222;padding:1em;overflow:auto;margin:0;"><code class="language-javascript">function setup() {
-  createCanvas(400, 400);
-  background(0);
-  stroke(255);
-  strokeWeight(10);
-}
-
-function draw() {
-  if (mouseIsPressed === true) {
-    // slower is heavier weight and faster is lighter weight
-    let distance = dist(mouseX, mouseY, pmouseX, pmouseY); // in terms of pixels 0-400
-    //nsole.log(distance);
-    let weight = map(distance, 0, 30, 30, 1, true); //strokeWeight -- pixels
-
-    strokeWeight(weight);
-
-    fill(255, 150); // 2 values: 1st greyscale, 2nd opacity/transparency
-    // circle(mouseX,mouseY,30);
-    line(mouseX, mouseY, pmouseX, pmouseY); //x1,y1,x2,y2
-  }
+  fill(255, 220, 120);
+  circle(x, y, 24);
 }
 </code></pre>
     </div>
@@ -1415,7 +877,7 @@ function draw() {
     <div class="col-md-6 card" style="padding: 10px">
       <div class="ratio ratio-16x9">
         <iframe
-          src="https://youtube.com/embed/7A5tKW9HGoM "
+          src="https://youtube.com/embed/m463X1cqV6s "
           frameborder="0"
           allow="fullscreen"
           allowfullscreen
@@ -1426,7 +888,7 @@ function draw() {
     <div class="col-md-6 card" style="padding: 10px">
       <div class="ratio ratio-16x9">
         <iframe
-          src="https://youtube.com/embed/1Osb_iGDdjk "
+          src="https://youtube.com/embed/qWIcAWYm-aU "
           frameborder="0"
           allow="fullscreen"
           allowfullscreen
@@ -1437,18 +899,7 @@ function draw() {
     <div class="col-md-6 card" style="padding: 10px">
       <div class="ratio ratio-16x9">
         <iframe
-          src="https://youtube.com/embed/r2S7j54I68c "
-          frameborder="0"
-          allow="fullscreen"
-          allowfullscreen
-        ></iframe>
-      </div>
-    </div>
-      
-    <div class="col-md-6 card" style="padding: 10px">
-      <div class="ratio ratio-16x9">
-        <iframe
-          src="https://youtube.com/embed/nSciDmhXaJk "
+          src="https://youtube.com/embed/EQrNtJxiN_A "
           frameborder="0"
           allow="fullscreen"
           allowfullscreen
