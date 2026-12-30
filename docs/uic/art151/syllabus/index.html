@@ -54,6 +54,7 @@
   html.in-canvas .row > .col-sm-6 { flex: 0 0 auto; width: 80%; }
   html.in-canvas .row > .col-sm-6:only-of-type,
   html.in-canvas .row > #sidebar + .col-sm-6 { width: 100%; }
+  html.in-canvas .row > .syllabus-page { width: 100%; }
   @media (max-width: 767px) {
     html.in-canvas .row > .col-sm-6 { width: 100%; }
   }
@@ -122,6 +123,41 @@
               
                
               
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/ai-ethics/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 AI Ethics Module
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
+              
+               
+              
 
               <li class="mb-1">
                 <a href="/uic/art151/computational-dialogues/">
@@ -138,6 +174,14 @@
                   </button>
                 </a>
               </li>
+              
+               
+              
+               
+              
+               
+              
+               
               
                
               
@@ -178,62 +222,6 @@
               
 
               <li class="mb-1">
-                <a href="/uic/art151/syllabus/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 Syllabus
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
-                <a href="/uic/art151/ai-ethics/">
-                  <button
-                    class="btn align-items-left rounded collapsed nav-butt"
-                    style="text-align: left"
-                    aria-expanded="false"
-                  >
-                
-                 AI Ethics Module
-            
-             
-                 
-                  </button>
-                </a>
-              </li>
-              
-               
-              
-               
-              
-
-              <li class="mb-1">
                 <a href="/uic/art151/materials/">
                   <button
                     class="btn align-items-left rounded collapsed nav-butt"
@@ -268,9 +256,34 @@
                 </a>
               </li>
               
+               
+              
+
+              <li class="mb-1">
+                <a href="/uic/art151/syllabus/">
+                  <button
+                    class="btn align-items-left rounded collapsed nav-butt"
+                    style="text-align: left"
+                    aria-expanded="false"
+                  >
+                
+                 Syllabus
+            
+             
+                 
+                  </button>
+                </a>
+              </li>
               
               
               
+              
+              
+               
+              
+               
+              
+               
               
                
               
@@ -593,41 +606,297 @@
           </div>
         </div>
       
-        
+        <link rel="stylesheet" href="/assets/css/syllabus.css" />
+<main class="col-sm-9 syllabus-page">
+  <div class="syllabus-toolbar">
+    <button type="button" class="syllabus-print" onclick="window.print()">
+      <i class="fas fa-print" aria-hidden="true"></i> Print / Save as PDF
+    </button>
+  </div>
+  <div class="syllabus-layout">
+    <aside class="syllabus-toc">
+<nav class="toc" aria-label="Table of contents">
+  <div class="card" style="margin:1.5em 0;">
+    <div class="card-header"><strong>Contents</strong></div>
+    <div class="card-body">
+      <ul class="toc-list list-unstyled mb-0">
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#learning-objectives">LEARNING OBJECTIVES</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#course-materials">COURSE MATERIALS</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#schedule">SCHEDULE</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#readings-and-screenings">Readings and Screenings</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#important-dates">Important Dates</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#grading-attendance-privacy-and-accommodation-policies">GRADING, ATTENDANCE, PRIVACY, AND ACCOMMODATION POLICIES</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#grading-breakdown">Grading Breakdown</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#assignments-30">Assignments (30%)</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#lectures-part-of-participation">Lectures (part of participation)</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#groups-drafts-and-critique-part-of-participation">Groups, drafts and critique (part of participation)</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#late-work">Late work</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#generative-ai">Generative AI</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#projects">Projects</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#project-1-generative-drawing-machine-installed">Project 1: Generative Drawing Machine, Installed</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#requirements">requirements</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#submission">submission</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#project-2-animated-tableau-in-space">Project 2: Animated Tableau in Space</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#narrative-tableau">Narrative &quot;Tableau&quot;</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#generative-art-moving-tableau">Generative Art Moving &quot;Tableau&quot;</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#requirements-2">Requirements</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#submission-2">Submission</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#module-1-generative-art">Module 1: Generative art</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#module-2-animation-and-movement">Module 2: Animation and Movement</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#project-3-immersive-world">Project 3: Immersive World</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#considerations">Considerations</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#requirements-3">Requirements</a></li>
+        <li class="toc-item toc-level-4"><a class="toc-link" href="#submission-3">Submission</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#project-rubric">Project Rubric</a></li>
+        <li class="toc-item toc-level-3"><a class="toc-link" href="#attendance">Attendance</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#disability-accomodations">Disability Accomodations</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#inclusivity-statement">Inclusivity Statement</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#religious-holiday-observance-policy">Religious Holiday Observance Policy</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#safe-space">Safe Space</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#image-reproduction">Image Reproduction</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#cheating">Cheating</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#digital-privacy-cada">Digital Privacy @ CADA</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#lecture-recordings">Lecture Recordings</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#student-disciplinary-policy">Student Disciplinary Policy</a></li>
+        <li class="toc-item toc-level-2"><a class="toc-link" href="#uic-resources">UIC Resources</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<style>
+  .toc-list .toc-level-3 { padding-left: 1.25em; }
+  .toc-list .toc-level-4 { padding-left: 2.5em; }
+  .toc-link { text-decoration: none; }
+  .toc-link:hover { text-decoration: underline; }
+  html { scroll-behavior: smooth; }
+</style>
+<script>
+  (function () {
+    // Assign ids to any headings that lack them, matching the build-time slugs.
+    function slug(t) {
+      return t.toLowerCase().trim()
+        .replace(/[^a-z0-9\s-]/g, "").replace(/\s+/g, "-").replace(/-+/g, "-");
+    }
+    document.addEventListener("DOMContentLoaded", function () {
+      var seen = {};
+      document.querySelectorAll("h2, h3, h4").forEach(function (h) {
+        if (h.id) return;
+        var id = slug(h.textContent) || "section";
+        seen[id] = (seen[id] || 0) + 1;
+        h.id = seen[id] > 1 ? id + "-" + seen[id] : id;
+      });
+    });
+    document.addEventListener("click", function (e) {
+      var link = e.target.closest(".toc-link");
+      if (!link) return;
+      var target = document.getElementById(
+        decodeURIComponent(link.getAttribute("href").slice(1))
+      );
+      if (!target) return;
+      e.preventDefault();
+      target.scrollIntoView({ behavior: "smooth", block: "start" });
+      history.replaceState(null, "", link.getAttribute("href"));
+    });
+  })();
+</script></aside>
+    <article class="syllabus-body">
 
 
 
 
-<div class="col-sm-6">
-        <div class="py-2">
-          <h1> UIC | ART 151 | Intro to Creative Coding for New Media Art </h1>
-          <ul class="list-group">
-            <li class="list-group-item">instructor: Dr. Grace Laroy Johnson (he/they)</li>
-            <li class="list-group-item">time: Tuesday && Thursday. Section 41862: 9:00-10:50am. Section 41864: 3:00-5:30pm</li>
-            <li class="list-group-item">term: Spring 2027</li>
-            <li class="list-group-item">location: Section 41862: Zoom, or asynchronous when indicated (link in Canvas). Section 41864: Art & Exhibition Hall 5226, or online when indicated</li>
-          </ul>
-        </div>
+<header class="syllabus-header">
+  <h1>UIC | ART 151 | Intro to Creative Coding for New Media Art</h1>
+  <ul class="list-group">
+    <li class="list-group-item">instructor: Dr. Grace Laroy Johnson (he/they)</li>
+    <li class="list-group-item">email: glj@uic.edu</li>
+    <li class="list-group-item">time: Tuesday &amp;&amp; Thursday. Section 41862: 9:00-10:50am. Section 41864: 3:00-5:30pm</li>
+    <li class="list-group-item">term: Spring 2027</li>
+    <li class="list-group-item">location: Section 41862: Zoom, or asynchronous when indicated (link in Canvas). Section 41864: Art &amp; Exhibition Hall 5226, or online when indicated</li>
+  </ul>
+</header>
 
 
-<div class="md-block"><p>This is a studio-based course that introduces students to computer programming with an emphasis on using creative practices to formulate new ideas. No previous programming experience is required. Students will develop a technical aptitude for generating dynamic and data-driven visual projects, and through a socio-historical analysis of computation, art and philosophy, contextualize their projects with an understanding of how computation has augmented how we make meaning from our visual environment. Composing a series of projects throughout the semester, students will experiment and develop their own strategies to develop and evaluate project rubrics and goals. Students will complete the class with a foundation of technical skills to pursue individual learning of more advanced programming, scripting, and web development. There are no prerequisites for this course.</p>
+<div class="md-block"><p>This is a studio-based course that introduces students to computer programming with an emphasis on using creative practices to formulate new ideas. No previous programming experience is required. Students will develop a technical aptitude for generating dynamic and interactive visual projects, and through a socio-historical analysis of computation, art and philosophy, contextualize their projects with an understanding of how computation has augmented how we make meaning from our visual environment. Composing a series of projects throughout the semester, students will experiment and develop their own creative strategies, culminating in an exhibition in New Art City, a collaborative 3D online environment. Students will complete the class with a foundation of technical skills to pursue individual learning of more advanced programming, scripting, and web development. There are no prerequisites for this course.</p>
 <p>The class will be taught as a series of lectures, discussions, tutorials, project work, and student critiques.</p>
 </div>
 
 
-<h2>LEARNING OBJECTIVES</h2>
+<h2 id="learning-objectives">LEARNING OBJECTIVES</h2>
  
-<div class="md-block"><ul>
-<li>Acquire a vocabulary to unpack programming concepts and techniques with confidence.</li>
-<li>Critically examining how new media art is entangled in histories of culture and technology.</li>
-<li>Develop idiosyncratic processes to facilitate creatively engaging with computation</li>
-<li>Produce a series of works from exercises to longer-term projects.</li>
-<li>Productively discuss and critique peers’ work.</li>
-<li>Connect technical skills to critical thinking to create meaningful artistic compositions.</li>
+<div class="md-block"><p>By the end of this course, you will be able to:</p>
+<ul>
+<li>Write p5.js sketches that use variables, conditionals, loops, functions, and randomness/noise to generate images and animation. <em>(assignments; Projects 1–2)</em></li>
+<li>Design a generative system with tunable parameters, and choose among and defend its outputs. <em>(Project 1)</em></li>
+<li>Compose in time and space through animation, interaction, sound, and a shared 3D exhibition. <em>(Projects 2–3)</em></li>
+<li>Situate your work within the histories and politics of computational art, including questions of authorship, AI, and access. <em>(readings, lectures, Computational Dialogues)</em></li>
+<li>Give specific, usable critique and act on the critique you receive. <em>(drafts and critiques)</em></li>
+<li>Use documentation and community resources to keep learning on your own. <em>(assignments)</em></li>
 </ul>
 </div>
 
-<h3>Important Dates</h3>
+<h2 id="course-materials">COURSE MATERIALS</h2>
+
+<div class="md-block"><p><strong>Textbook (free PDF on the course site):</strong> Lauren McCarthy, Casey Reas, and Ben Fry, <em>Make: Getting Started with p5.js</em>.</p>
+<p><strong>Readings:</strong> selected chapters from Winnie Soon and Geoff Cox, <em>Aesthetic Programming: A Handbook of Software Studies</em> (Open Humanities Press, 2020; open access), which pairs p5.js techniques with critical and cultural readings.</p>
+<p><strong>External course website:</strong> I host a website for all of my courses, which contains examples, links to video tutorials, lists of relevant functions and concepts by week, and artist screenings and explanations of the techniques we are learning. Its pages also open inside Canvas.</p>
+<p><strong>Software (free):</strong></p>
+<ul>
+<li><a href="https://editor.p5js.org/">p5.js Web Editor</a>, in your browser</li>
+<li><a href="https://newart.city/">New Art City</a>, in your browser</li>
+<li><a href="https://poly.cam/">Polycam</a>, a 3D scanning app for your phone (from Week 7)</li>
+<li><a href="https://www.audacityteam.org/">Audacity</a>, an audio editor you install on your computer (from Week 12)</li>
+<li><a href="https://freesound.org/">Freesound</a>, a library of shared sounds; you need a free account (from Week 12)</li>
+<li>Microsoft Copilot, for the Computational Dialogues assignment only (Week 6)</li>
+</ul>
+<p>No software purchase is required for this course.</p>
+<p><strong>Equipment:</strong> a laptop or desktop computer (phones and tablets will not work for coding), a reliable internet connection, and headphones for the sound labs. You also need Zoom for online meetings, and a phone that can run Polycam for the scanning lab. If your phone can't scan, you can pair up. The <a href="/uic/art151/materials/">Materials page</a> has more detail on computers and cameras.</p>
+<p>Every tutorial is recorded and posted to Canvas.</p>
+</div>
+
+<h2 id="schedule">SCHEDULE</h2>
+
+<div class="md-block"><table>
+<thead>
+<tr>
+<th>Week</th>
+<th>Topic</th>
+<th>Due</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Asynchronous: syllabus, p5.js setup, AI ethics module</td>
+<td>First sketch; syllabus and AI ethics quizzes</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Lecture 1: Rules before computers. Simple 2D shapes</td>
+<td>Self Portrait</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Lecture 2: Generative art now. Variables and for loops. New Art City lab 1</td>
+<td>For Loop Remix</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Nested for loops and randomness. New Art City lab 2</td>
+<td>Nested Loops + Variations</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Noise, seeds and conditionals. Project 1 work session</td>
+<td>Noise; Project 1 draft</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Project 1 critique:</strong> Generative Drawing Machine, Installed. Lecture 3: Who is the author?</td>
+<td>Project 1; Computational Dialogues</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Animation loops. Polycam lab</td>
+<td>Animation Loops</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Transformations. Moving images in New Art City</td>
+<td>Transformations</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Media: images, tint and filter. Sprite animation</td>
+<td>Media; Project 2 proposal</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Lecture 4: Games and simulation. Interactivity. Project 2 work session</td>
+<td>Button Interface; Project 2 draft</td>
+</tr>
+<tr>
+<td></td>
+<td><em>Spring vacation, March 22–26</em></td>
+<td></td>
+</tr>
+<tr>
+<td>11</td>
+<td>Project 2 work day. <strong>Project 2 critique:</strong> Animated Tableau in Space</td>
+<td>Project 2 (Thursday, April 1)</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Project 2 critique continues. Lecture 5: Sound and music. Audacity lab 1</td>
+<td>Project 3 proposal</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Lecture 6: Bodies in virtual space. Audacity lab 2</td>
+<td>Sound Sketch</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Project 3 work time and test walk</td>
+<td>Project 3 draft</td>
+</tr>
+<tr>
+<td>15</td>
+<td><strong>Project 3 critique:</strong> Immersive World, and joint opening in New Art City</td>
+<td>Project 3</td>
+</tr>
+</tbody>
+</table>
+<p>Exact due dates are in Canvas.</p>
+</div>
+
+<h3 id="readings-and-screenings">Readings and Screenings</h3>
+
+<div class="md-block"><p>Textbook chapters are listed on each week's page. Alongside them, each module pairs technique with context: who makes this kind of work, and what is at stake in it. The artists are introduced in the <a href="/uic/art151/lectures/">lectures</a>.</p>
+<p><strong>Module 1: Generative Art (Weeks 1–6)</strong></p>
+<p><em>Week 1, AI ethics</em></p>
+<ul>
+<li>Reading: <a href="https://github.com/processing/p5.js/blob/main/AI_USAGE_POLICY.md">p5.js AI usage policy</a></li>
+<li>Reading: Winnie Soon and Geoff Cox, <em>Aesthetic Programming</em>, Chapter 10, <a href="https://hackmd.io/@aesthetic-programming/BkXxIncXK">“Machine unlearning”</a>, opening section</li>
+</ul>
+<p><em>Lecture 1, Week 2: Rules before computers</em></p>
+<ul>
+<li>Screening: <a href="https://www.youtube.com/watch?v=8tNESHtfkr0">Generative Art Exploration Chapter V: The Life and Work of Vera Molnár</a> (Sotheby's)</li>
+<li>Screening: <a href="https://joantruckenbrod.com/">Joan Truckenbrod</a>, early computer art</li>
+<li>Screening: Ron Eglash, <a href="https://www.ted.com/talks/ron_eglash_the_fractals_at_the_heart_of_african_designs">The Fractals at the Heart of African Designs</a> (TED, 2007)</li>
+</ul>
+<p><em>Lecture 2, Week 3: Generative art now</em></p>
+<ul>
+<li>Screening: Casey Reas, <a href="https://reas.com/century"><em>CENTURY</em></a> (2021)</li>
+<li>Screening: <a href="https://www.youtube.com/watch?v=CaF0t8QrQjE">10 Years of Daily Sketching ft. Zach Lieberman</a> (Figma Config)</li>
+<li>Screening: <a href="https://www.newrafael.com/">Rafaël Rozendaal</a>, websites as artworks</li>
+<li>Screening: Lee Tusman, <a href="https://leetusman.com/projects/comfortably/"><em>I Act Comfortably with Others</em></a> (2025)</li>
+</ul>
+<p><em>Weeks 4–5: Randomness</em></p>
+<ul>
+<li>Reading: Nick Montfort et al., <a href="https://10print.org/"><em>10 PRINT CHR$(205.5+RND(1)); : GOTO 10</em></a> (MIT Press, 2012; free PDF), selections on randomness</li>
+</ul>
+<p><em>Lecture 3, Week 6: Who is the author?</em></p>
+<ul>
+<li>Screening: Lauren Lee McCarthy, <a href="https://get-lauren.net/Good-Night"><em>Good Night</em></a></li>
+<li>Reading: Winnie Soon and Geoff Cox, <em>Aesthetic Programming</em>, Chapter 5, “Auto-generator”</li>
+</ul>
+<p><strong>Module 2: Animation, Interaction, and Movement (Weeks 7–11)</strong></p>
+<p><em>Lecture 4, Week 10: Games and simulation</em></p>
+<ul>
+<li>Reading: <em>Aesthetic Programming</em>, Chapter 2, “Variable Geometry” (on emoji and the politics of representation) and Chapter 3, “Infinite Loops” (on time and the throbber)</li>
+</ul>
+<p><strong>Module 3: Sound and Virtual Space (Weeks 12–15)</strong></p>
+<p><em>Lecture 5, Week 12: Sound and music</em></p>
+<ul>
+<li>Listening in class</li>
+</ul>
+<p><em>Lecture 6, Week 13: Bodies in virtual space</em></p>
+<ul>
+<li>Reading: Legacy Russell, <em>Glitch Feminism: A Manifesto</em> (Verso, 2020), selections, on the online body and digital space</li>
+</ul>
+</div>
+
+<h3 id="important-dates">Important Dates</h3>
 <ul class="list-group">
   
   <li class="list-group-item">January 11, M Instruction begins.</li>
@@ -644,9 +913,9 @@
   
 </ul>
 
-<h2>GRADING, ATTENDANCE, PRIVACY, AND ACCOMODATION POLICIES</h2>
+<h2 id="grading-attendance-privacy-and-accommodation-policies">GRADING, ATTENDANCE, PRIVACY, AND ACCOMMODATION POLICIES</h2>
 
-<h3>Grading Breakdown</h3>
+<h3 id="grading-breakdown">Grading Breakdown</h3>
 
 
  
@@ -666,12 +935,12 @@
 
 
  
-<div class="md-block"><h3>Assignments (30%)</h3>
-<p>Most weeks you will complete a short assignment that practices that week's technique. Each one is described on its week's page. Coding sketches are graded on effort: a complete, good-faith attempt earns full credit, even if it doesn't fully work.</p>
+<div class="md-block"><h3 id="assignments-30">Assignments (30%)</h3>
+<p>Most weeks you will complete a short assignment that practices that week's technique. Each one is described on its week's page. Most are graded on effort: a complete, good-faith attempt earns full credit, even if it doesn't fully work.</p>
 <p>You post every assignment and project to a Canvas discussion, so the class can see and learn from each other's work. Each post has your group number, your p5.js link, a screenshot and one sentence about a choice you made. If you have a good reason not to share a piece, talk to me.</p>
-<h3>Lectures (part of participation)</h3>
+<h3 id="lectures-part-of-participation">Lectures (part of participation)</h3>
 <p>After Lectures 1, 2, 4, 5 and 6 you take a short open-notes check and write a response of about 100 words. For Lecture 3 you complete the assignment &quot;Computational dialogues new and old&quot; instead.</p>
-<h3>Groups, drafts and critique (part of participation)</h3>
+<h3 id="groups-drafts-and-critique-part-of-participation">Groups, drafts and critique (part of participation)</h3>
 <p>You will be in one of four groups all semester. Before each project is due, you post a draft and reply to two people in your group. Each reply has three parts:</p>
 <ol>
 <li>I notice... (one specific thing on screen or in the code)</li>
@@ -679,27 +948,29 @@
 <li>Try... (one change, with a reason)</li>
 </ol>
 <p>In the in-person section, every student shows every project in class. In the online section, groups take turns: Groups 1 and 3 show Project 1, and Groups 2 and 4 show Project 2. When your group isn't showing, you critique each other's projects in the Canvas discussion. Online students also reply to one person in their group each week.</p>
-<h3>Late work</h3>
-<p>Coding sketches may be submitted up to one week after the end of their module for half credit. After that, they receive no credit. Projects may be submitted late with a penalty of one letter grade for each week they are late.</p>
-<h3>Generative AI</h3>
+<h3 id="late-work">Late work</h3>
+<p>Assignments may be submitted up to one week after the end of their module for half credit. After that, they receive no credit. Projects may be submitted late with a penalty of one letter grade for each week they are late.</p>
+<h3 id="generative-ai">Generative AI</h3>
 <p>Here, generative AI means any tool that produces code, text, images, sound or 3D models from a prompt, including chatbots and the suggestions built into code editors.</p>
 <p><strong>What you may do.</strong> You may use AI the way you would use documentation or a tutor: to understand a concept or an error message.</p>
 <p><strong>What you may not do.</strong> You may not use AI to generate code, images, sound, 3D models or writing that you submit. The work you hand in should be your own, and you should be able to explain it. The one exception is the assignment &quot;Computational dialogues new and old&quot;, where you generate images on purpose and keep a log. Those images stay in that assignment and can't be used in your projects.</p>
 <p><strong>Tell me.</strong> If an AI tool helped you understand something, add a comment in your code that names the tool and what you asked.</p>
+<p><strong>Explain your work.</strong> In critique, you will walk us through your work line by line. If you can't explain part of your work yet, bring it to office hours and we'll work through it together. If your group isn't showing that project in class, explain your code line by line in your change note instead.</p>
 <p><strong>Why.</strong> This class is about the craft of creative coding and the link between computational thinking and an artistic eye. Generating code skips the practice that builds both.</p>
 <p><strong>If I have questions about your work,</strong> I'll ask you to walk me through it. If you can't, we'll meet, and I may ask you to redo the work. Submitting generated work as your own can lead to failing the assignment and a report under UIC's academic integrity process.</p>
 <p><strong>Let's talk.</strong> These tools change quickly. If you're unsure, ask me before you submit.</p>
 </div>
 
-<h3>Projects</h3>
+<h3 id="projects">Projects</h3>
 
  
-<div class="md-block"><p>You will earn the majority of your grade from your sustained and considered engagement with three projects. Each project will ask you to integrate fundamental technical and artistic creative coding techniques into a polished art work for a collective classroom critique.</p>
+<div class="md-block"><p>You will earn the majority of your grade from your sustained and considered engagement with three projects. Each project will ask you to integrate fundamental technical and artistic creative coding techniques into a polished art work for a collective classroom critique. All projects are assessed with the project rubric on the <a href="/uic/art151/syllabus/">syllabus</a>; each prompt lists its own technical requirements.</p>
+<p>In critique, you will walk us through your work line by line.</p>
 <p>All three projects live in one New Art City room, which you open in Week 3. Project 1 fills it with still images, Project 2 adds movement and a 3D scan, and Project 3 adds sound and turns it into a finished world.</p>
-<p>For every project you also hand in a change note of about 100 words. Say what you changed after your draft feedback, then paste one block of your own code and explain in plain language what it does. Name any tutorial or borrowed code in a comment where you use it.</p>
+<p>For every project you also hand in a change note of about 100 words. Say what you changed after your draft feedback, then paste one block of your own code and explain it line by line in plain language. Name any tutorial or borrowed code in a comment where you use it.</p>
 </div>
  
-<div class="md-block"><h3>Project 1: Generative Drawing Machine, Installed</h3>
+<div class="md-block"><h3 id="project-1-generative-drawing-machine-installed">Project 1: Generative Drawing Machine, Installed</h3>
 <p>Using p5*js, create a drawing machine. We are drawing on the legacy of artists working in the branch of creative coding called generative art, including artists such as Vera Molnar, Casey Reas, Joan Truckenbrod, Rafael Rozendaal, and Zach Lieberman.</p>
 <p>Your drawing machine is a <em>compositional system</em> built using the foundational technical elements of this semester.</p>
 <p><em>For loops</em> are a fundamental structure of create code that allow us to repeat a process like drawing a shape, but vary its position or color. We do this by using the structuring variable inside the for loop inside of drawing functions like <code>rect()</code> or <code>fill()</code>. A standard and reliable way to use a for loop is to nest one for loop inside another to create a grid of shapes. This provides you with a regular structure into which you will introduce variation.</p>
@@ -707,7 +978,7 @@
 <p><em>Randomness</em> will use the <code>random()</code> and/or <code>noise()</code> function to introduce non-linear or unexpected variation into how your shapes are drawn. You may randomize the color palette by declaring a variable <code>let r = random(100,150)</code> and using that as the red value in fill (e.g. <code>fill(r,100,0)</code>). You may offset the x position of each shape in your grid by declaring a variable <code>let xOffset = random(-10,10)</code> and adding that to the x position of each shape your drawing machine draws (e.g. <code>circle(x+xOffset,y,w)</code>).</p>
 <p>Once you've gotten your drawing machine up and running, tune your drawing machine by experimenting with the global variables you've created. You may be inspired to go back and add other elements to your machine.</p>
 <p>Ultimately, you will choose three images your drawing machine has created. Use <code>randomSeed()</code> and/or <code>noiseSeed()</code> to &quot;lock in&quot; each one. The idea here is to challenge yourself to make more and more discerning artistic decisions. Then install the images in your New Art City room.</p>
-<h4>requirements</h4>
+<h4 id="requirements">requirements</h4>
 <ul>
 <li>use at least one <code>for loop</code>. Some A-level projects may use only one, but it's very likely you will need to use two or more <code>for loop</code>s, nested or otherwise.</li>
 <li>use at least 4 global variables that can be changed to influence the outcome of your generative drawing machine</li>
@@ -715,10 +986,10 @@
 <li>use <code>random()</code> and/or <code>noise()</code></li>
 <li>use <code>randomSeed()</code> or <code>noiseSeed()</code> and select three final images from the same machine</li>
 <li>install the images in your New Art City room: at least one hung as an image and at least one wrapped onto a 3D form</li>
-<li>you are present for critique and participate in others' critique</li>
+<li>you are present for critique, explain your code line by line, and participate in others' critique</li>
 <li>no WEBGL or 3D.</li>
 </ul>
-<h4>submission</h4>
+<h4 id="submission">submission</h4>
 <p>Post these to the Project 1 discussion in Canvas:</p>
 <ul>
 <li>your p5.js URL</li>
@@ -728,24 +999,24 @@
 </ul>
 </div>
  
-<div class="md-block"><h3>Project 2: Animated Tableau in Space</h3>
+<div class="md-block"><h3 id="project-2-animated-tableau-in-space">Project 2: Animated Tableau in Space</h3>
 <p>We are now composing in time, and for a place in your New Art City room. Using p5*js, use the canvas to create an animated artwork. You may make a gamelike animation, a sketch of a scene of an animated narrative, or a moving composition that continues in the aesthetic of generative art.</p>
-<h4>Narrative &quot;Tableau&quot;</h4>
+<h4 id="narrative-tableau">Narrative &quot;Tableau&quot;</h4>
 <p>When we hear the word &quot;animation&quot;, we might think of a scene with a background and foreground which either plays automatically (more scene or narrative adjacent) or is activated by interactivity (more game like).</p>
 <p>You should not aim to create an entire narrative or playable game with win and lose conditions. This is what is meant by &quot;tableau&quot;. Aim instead to create something that gestures towards that: in the case of the narrative scene, maybe you are setting the scene just before the story starts. In the case of the interactive element, you may aim to have a convincing and satisfying interactive behavior that moves a character along.</p>
-<h4>Generative Art Moving &quot;Tableau&quot;</h4>
+<h4 id="generative-art-moving-tableau">Generative Art Moving &quot;Tableau&quot;</h4>
 <p>You may elect to continue working in a more geometric and visually abstract fashion as we saw in the first project, except this time your work will require motion. This time you should <em>not</em> use noLoop() as we want for your composition to change over time. In this approach, you may use any and all of the techniques described above to create movement, including interactivity, changing variables linearly (+,-, for example), animation loops, LFOs, sine wave or circular movement, translate, rotate, etc. The difference is primarily that you are not trying to render a scene, but working with shapes (or images!) to create a more abstract visual.</p>
 <p>In our tutorials, we have seen two different ways of approaching animation and movement in p5. Many of you will find it convenient to choose one or the other, but both approaches can be combined in interesting ways as well.</p>
-<h4>Requirements</h4>
+<h4 id="requirements-2">Requirements</h4>
 <ul>
 <li>your sketch must be animated: do not use <code>noLoop()</code></li>
 <li>choose a narrative, game-like or generative moving tableau</li>
 <li>use at least three techniques from Module 1 and at least three from Module 2 (reviewed below)</li>
 <li>export a loop with <code>saveGif()</code> and install it in your room</li>
 <li>add at least one object you scanned in Polycam, chosen because it belongs in the tableau</li>
-<li>you are present for critique and participate in others' critique</li>
+<li>you are present for critique, explain your code line by line, and participate in others' critique</li>
 </ul>
-<h4>Submission</h4>
+<h4 id="submission-2">Submission</h4>
 <p>Submit a short proposal first. Then post these to the Project 2 discussion in Canvas:</p>
 <ul>
 <li>your p5.js URL</li>
@@ -754,7 +1025,7 @@
 <li>your change note</li>
 </ul>
 <p>In both cases, you should aim to use coding elements which support your artistic vision, integrating elements from this module with the previous module. You do not need to use all of these, but you will likely use three or four from each module. What I am most interested in is that you have created a compelling animated sketch that evidences two weeks of work. As a review:</p>
-<h4>Module 1: Generative art</h4>
+<h4 id="module-1-generative-art">Module 1: Generative art</h4>
 <ul>
 <li>variables (in both local and global scope)</li>
 <li>simple 2D shapes</li>
@@ -767,7 +1038,7 @@
 <li><code>noise()</code></li>
 <li><code>if/else</code> conditional statements</li>
 </ul>
-<h4>Module 2: Animation and Movement</h4>
+<h4 id="module-2-animation-and-movement">Module 2: Animation and Movement</h4>
 <ul>
 <li>changing variables with <code>+=</code>, <code>++</code>, etc.</li>
 <li>using <code>noise()</code> with <code>frameCount</code> to fluidly change the output</li>
@@ -795,21 +1066,21 @@
 </ul>
 </div>
  
-<div class="md-block"><h3>Project 3: Immersive World</h3>
+<div class="md-block"><h3 id="project-3-immersive-world">Project 3: Immersive World</h3>
 <p>Your New Art City room becomes a finished environment, and it opens as part of a joint exhibition with the other section. We are now composing in time, in 3D space, and with sound.</p>
-<h4>Considerations</h4>
+<h4 id="considerations">Considerations</h4>
 <p>How can you make use of this 3D space? Will it be everyday or fantastical? What kinds of experiences do you want it to promote: playful, mysterious, hype? How can sound and images create a sense of immersion? What should a visitor notice first, and where should they go next?</p>
-<h4>Requirements</h4>
+<h4 id="requirements-3">Requirements</h4>
 <ul>
 <li>one new p5 sketch that is the star of the space. It may be a still image, a moving image, or a texture on a 3D object. It should not simply be dropped in.</li>
 <li>a sound piece edited in Audacity from at least three sources, one of them recorded by you</li>
 <li>two placed sounds: one ambient and one positional</li>
 <li>a clear path for the visitor, made with architecture, portals, light or sound</li>
 <li>an artist statement of at least 100 words that names one artist from the lectures and credits every borrowed sound and model</li>
-<li>you are present for critique and participate in others' critique</li>
+<li>you are present for critique, explain your code line by line, and participate in others' critique</li>
 </ul>
 <p>You may keep work from Projects 1 and 2 in the room, add more sketches, and use 3D assets from Miss Sammie's Garden, Polycam or other sources.</p>
-<h4>Submission</h4>
+<h4 id="submission-3">Submission</h4>
 <p>Submit a short proposal first. Then post these to the Project 3 discussion in Canvas:</p>
 <ul>
 <li>the link to your room</li>
@@ -820,35 +1091,50 @@
 </div>
 
 
+<h3 id="project-rubric">Project Rubric</h3>
+<p>All projects are assessed with this rubric. Each project prompt lists its own technical requirements and submission items.</p>
+<div class="table-responsive">
+<table class="table table-bordered rubric-table">
+  <thead>
+    <tr>
+      <th scope="col">Criterion (weight)</th>
+      <th scope="col">Exemplary (A)</th><th scope="col">Proficient (B)</th><th scope="col">Developing (C)</th><th scope="col">Beginning (D/F)</th>
+    </tr>
+  </thead>
+  <tbody>
+    
+    <tr>
+      <th scope="row">Technical execution (30%)</th>
+      <td>Meets every technical requirement in the prompt and uses the module&#39;s techniques with intention, often going beyond them; the code is organized and commented, and the work runs reliably.</td><td>Meets all technical requirements; some techniques are used only minimally; the code is mostly organized.</td><td>Meets most requirements; one is missing or does not work as intended.</td><td>Several requirements are missing, or the work does not run.</td>
+    </tr>
+    
+    <tr>
+      <th scope="row">Experimentation and range (20%)</th>
+      <td>Clearly explores the possibilities of the techniques and materials, testing and pushing ideas well beyond a first attempt.</td><td>Shows some exploration beyond a first attempt.</td><td>Exploration is minimal or accidental.</td><td>Little or no evidence of exploration.</td>
+    </tr>
+    
+    <tr>
+      <th scope="row">Aesthetic discernment (30%)</th>
+      <td>Makes clear, deliberate choices (composition, color, motion, space, sound) that serve the work&#39;s intent, explains those choices convincingly in critique, and takes a risk.</td><td>Choices are deliberate and mostly coherent and are explained in critique.</td><td>Choices look like defaults or go unexamined; little explanation.</td><td>No evident decisions; no explanation.</td>
+    </tr>
+    
+    <tr>
+      <th scope="row">Critique (20%)</th>
+      <td>Explains code and choices clearly; gives specific, generous feedback to at least two classmates (spoken, in chat, or in writing).</td><td>Explains the work; gives feedback to at least one classmate.</td><td>Brief explanation; minimal feedback.</td><td>Absent from critique with no alternative contribution.</td>
+    </tr>
+    
+  </tbody>
+</table>
+</div>
+<p>Most assignments and in-class exercises are graded on completion and good-faith experimentation, not perfection. Participation can take many forms: speaking, chat, private messages to me, or written responses to classmates&#39; work.</p>
+
+
 
 <h5>Department of Art, UIC</h5>
 
-<h3>Contact / Credit Hour Policies</h3>
-<p></p>
 
 
-
-
-
-
-<h3>Grading Key</h3>
-<ul class="list-group">
-  
-  <li class="list-group-item">A Work is of exceptionally high quality both technically and conceptually. The student and work exhibits ambition that is successfully realized far beyond the level required and could not be improved in any way. The student takes big risks! The student is always on time and prepared, vocal in class, inquisitive, and clearly invested in what they are thinking about and making both in class and outside of class. The student takes copious notes and refers to their notes regularly. Projects must show significant growth between class periods. The student must display significant growth over the course of the semester through risk, experimentation, and care for their work and what they are learning.</li>
-  
-  <li class="list-group-item">B Work is of good effort with creative ideas, but not accomplished to fully embody the initial conceptual or formal impetus. The student and their work display little risk in creative execution of projects and remains steadfast in their familiar ways of working and thinking. Ideas are safe and predictable. The student takes notes randomly and hardly refers to them. The student is on time but scattered and less prepared.</li>
-  
-  <li class="list-group-item">C Work is average, the assignments have been fulfilled and on time but with minimal effort. Barely meets the requirements of the assignment with little or no regard for the depth of the artist’s known potential. Predictably late and unprepared for class, often not taking any notes or making effort to remember what was said in class. The student is quiet during conversations and little work is being done outside of class.</li>
-  
-  <li class="list-group-item">D The work does not meet the assignment’s criteria, and/or is incomplete at critique time. The student has poor attendance, is absent minded in lectures and conversations, and shows little to no work being done outside of class.</li>
-  
-  <li class="list-group-item">F Failure to complete projects, or to participate in critique, or failure to arrive prepared for class routinely.</li>
-  
-</ul>
-
-
-
-<h3>Attendance</h3>
+<h3 id="attendance">Attendance</h3>
 
   
 <p>The following had been carefully written  by the faculty of the UIC Art Department and is used in all art classes.</p>
@@ -868,7 +1154,7 @@
 
 
  
-<div class="md-block"><h2>Disability Accomodations</h2>
+<div class="md-block"><h2 id="disability-accomodations">Disability Accomodations</h2>
 <p>
   >UIC is committed to full inclusion and participation of people with
   disabilities in all aspects of university life. If you face or anticipate
@@ -880,7 +1166,7 @@
   of Accommodation (LOA). Upon receipt of an LOA, I will gladly work with you
   and the DRC to implement approved accommodations.
 </p>
-<h2>Inclusivity Statement</h2>
+<h2 id="inclusivity-statement">Inclusivity Statement</h2>
 <p>
   “UIC values diversity and inclusion. Regardless of age, disability, ethnicity,
   race, gender, gender identity, sexual orientation, socioeconomic status,
@@ -891,7 +1177,7 @@
   your inclusion, engagement, accurate assessment or achievement, please notify
   me or your TA as soon as possible.”
 </p>
-<h2>Religious Holiday Observance Policy</h2>
+<h2 id="religious-holiday-observance-policy">Religious Holiday Observance Policy</h2>
 <p>
   In accordance with Illinois state laws and with respect for cultural
   diversity, we will make every effort to avoid scheduling examinations or
@@ -906,7 +1192,7 @@
     >UIC’s Policy on religious holidays and Religious Calendar</a
   >
 </p>
-<h2>Safe Space</h2>
+<h2 id="safe-space">Safe Space</h2>
 <p>
   The UIC School of Art & Art History is committed to creating a safe space in
   our classrooms that is a welcoming, supportive, and safe environment for
@@ -923,14 +1209,14 @@
     >SAAH’s Allyship Booklet</a
   >.
 </p>
-<h2>Image Reproduction</h2>
+<h2 id="image-reproduction">Image Reproduction</h2>
 <p>
   Images of projects created in this course may be used for educational
   purposes, including instruction in future courses and promotion of the School,
   College or University. If you have concerns about sharing or distributing any
   of your work for these purposes, please discuss these with your instructor.
 </p>
-<h2>Cheating</h2>
+<h2 id="cheating">Cheating</h2>
 <p>
   In accordance with UIC policies, any student caught copying homework,
   plagiarizing a paper, or any copying visual material without giving
@@ -944,7 +1230,7 @@
     University.
   </li>
 </ol>
-<h2>Digital Privacy @ CADA</h2>
+<h2 id="digital-privacy-cada">Digital Privacy @ CADA</h2>
 <p>
   The College of Architecture, Design, and the Arts (CADA) strives to safeguard
   the privacy of its faculty, students, prospective students, and employees in
@@ -966,7 +1252,7 @@
   Assistant Dean Dina Taylor (dltaylor@uic.edu) or Associate Dean Cheryl Towler
   Weese (cheryltw@uic.edu).
 </p>
-<h2>Lecture Recordings</h2>
+<h2 id="lecture-recordings">Lecture Recordings</h2>
 <p>
   Occasionally, class sessions may be recorded via Zoom (or a similar platform)
   for the purposes of study / review or for students who are unable to attend an
@@ -1014,7 +1300,7 @@
   violate this policy may be subject to disciplinary action under the UIC
   Student Disciplinary Policy.
 </p>
-<h2>Student Disciplinary Policy</h2>
+<h2 id="student-disciplinary-policy">Student Disciplinary Policy</h2>
 <p>
   The
   <a
@@ -1031,7 +1317,7 @@
   >
 </p>
 <hr />
-<h2>UIC Resources</h2>
+<h2 id="uic-resources">UIC Resources</h2>
 <ul>
   <li>
     <a href="https://csrc.uic.edu/">UIC Commuter and Off-campus Life Center</a>
@@ -1066,7 +1352,9 @@
   </li>
 </ul>
 </div>
-
+</article>
+  </div>
+</main>
 
       
         </div>

@@ -13,7 +13,7 @@ How can you make use of this 3D space? Will it be everyday or fantastical? What 
 - two placed sounds: one ambient and one positional
 - a clear path for the visitor, made with architecture, portals, light or sound
 - an artist statement of at least 100 words that names one artist from the lectures and credits every borrowed sound and model
-- you are present for critique and participate in others' critique
+- you are present for critique, explain your code line by line, and participate in others' critique
 
 You may keep work from Projects 1 and 2 in the room, add more sketches, and use 3D assets from Miss Sammie's Garden, Polycam or other sources.
 

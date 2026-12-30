@@ -18,6 +18,8 @@ Six short lectures connect what we make in p5.js to the artists and ideas around
 | 5. Sound and music | [Brian Eno and Peter Chilvers](https://www.generativemusic.com/), [Ryoji Ikeda](https://en.wikipedia.org/wiki/Ryoji_Ikeda), [Pamela Z](https://pamelaz.com/), [Holly Herndon](https://www.factmag.com/2012/11/15/speaking-in-code-holly-herndon-explains-why-the-laptop-is-the-most-personal-instrument-the-world-has-ever-known/), [Zimoun](https://zimoun.net/) | Listening in class |
 | 6. Bodies in virtual space | [Hito Steyerl](https://en.wikipedia.org/wiki/Hito_Steyerl), Legacy Russell, past New Art City shows | Legacy Russell, *Glitch Feminism*, selections |
 
+The full list of readings and screenings, by week, is on the [syllabus](/uic/art151/syllabus/#readings-and-screenings).
+
 ## After each lecture
 
 After Lectures 1, 2, 4, 5 and 6, you do two things in Canvas:

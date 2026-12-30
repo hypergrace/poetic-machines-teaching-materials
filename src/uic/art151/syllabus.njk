@@ -1,6 +1,6 @@
 ---
 weekNum: 0
-layout: base.njk
+layout: syllabus-page.njk
 title: Syllabus
 instructor: Dr. Grace Laroy Johnson (he/they)
 email: glj@uic.edu
@@ -14,7 +14,16 @@ des: "/src/uic/art151/content/description.md"
 {% set grades = grading.uic %}
 
 {# course header #}
-{% syllabusHeader course, instructor, time, term, location %}
+<header class="syllabus-header">
+  <h1>{{ course }}</h1>
+  <ul class="list-group">
+    <li class="list-group-item">instructor: {{ instructor }}</li>
+    <li class="list-group-item">email: {{ email }}</li>
+    <li class="list-group-item">time: {{ time }}</li>
+    <li class="list-group-item">term: {{ term }}</li>
+    <li class="list-group-item">location: {{ location }}</li>
+  </ul>
+</header>
 {# course description #}
 {% set snippet %}
 {% include "./content/description.md" %} 
@@ -28,6 +37,24 @@ des: "/src/uic/art151/content/description.md"
 {% endset %} 
 {% markdown snippet %}
 
+<h2>COURSE MATERIALS</h2>
+{% set snippet %}
+{% include  "./content/materials.md" %}
+{% endset %}
+{% markdown snippet %}
+
+<h2>SCHEDULE</h2>
+{% set snippet %}
+{% include  "./content/schedule.md" %}
+{% endset %}
+{% markdown snippet %}
+
+<h3>Readings and Screenings</h3>
+{% set snippet %}
+{% include  "./content/screenings.md" %}
+{% endset %}
+{% markdown snippet %}
+
 <h3>Important Dates</h3>
 <ul class="list-group">
   {% for d in calendar %}
@@ -35,7 +62,7 @@ des: "/src/uic/art151/content/description.md"
   {% endfor %}
 </ul>
 
-<h2>GRADING, ATTENDANCE, PRIVACY, AND ACCOMODATION POLICIES</h2>
+<h2>GRADING, ATTENDANCE, PRIVACY, AND ACCOMMODATION POLICIES</h2>
 
 <h3>Grading Breakdown</h3>
 
@@ -71,24 +98,14 @@ des: "/src/uic/art151/content/description.md"
 {% markdown snippet %}
 
 
+{% include "rubric.njk" %}
+
 {% if grades.note%}
 <h5>{{ grades.note }}</h5>
 {% endif %}
+{% if grades.contact %}
 <h3>Contact / Credit Hour Policies</h3>
 <p>{{ grades.contact }}</p>
-
-
-
-
-{% if grades.key %}
-
-<h3>Grading Key</h3>
-<ul class="list-group">
-  {% for i in grades.key%}
-  <li class="list-group-item">{{ i.label}} {{i.description}}</li>
-  {% endfor %}
-</ul>
-
 {% endif %}
 
 <h3>Attendance</h3>
@@ -108,4 +125,3 @@ des: "/src/uic/art151/content/description.md"
 {% include "../content/syllabus-stock.html" %} 
 {% endset %} 
 {% markdown snippet %}
-

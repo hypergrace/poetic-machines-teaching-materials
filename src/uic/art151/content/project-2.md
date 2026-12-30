@@ -21,7 +21,7 @@ In our tutorials, we have seen two different ways of approaching animation and m
 - use at least three techniques from Module 1 and at least three from Module 2 (reviewed below)
 - export a loop with `saveGif()` and install it in your room
 - add at least one object you scanned in Polycam, chosen because it belongs in the tableau
-- you are present for critique and participate in others' critique
+- you are present for critique, explain your code line by line, and participate in others' critique
 
 #### Submission
 
