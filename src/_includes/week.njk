@@ -231,11 +231,11 @@ layout: base.njk
   {% endif %} 
 </div>
 {% endif %}
-{% if memberCollection == "ats2101" or memberCollection == "art151" %}
+{% if (memberCollection == "ats2101" or memberCollection == "art151") and gallery != "none" %}
 <div class = "card">
   <h3>Examples</h3>
   
-{% p5gallery "src/scripts/introp5/" + weekNum %}
+{% if gallery %}{% p5gallery "src/scripts/" + gallery %}{% else %}{% p5gallery "src/scripts/introp5/" + weekNum %}{% endif %}
 
 {# 
   {% elif e.type == "gist"%}

@@ -4,13 +4,13 @@ layout: base.njk
 title: Syllabus
 instructor: Dr. Grace Laroy Johnson (he/they)
 email: glj@uic.edu
-term: Fall 2026
-time: "Tuesday && Thursday, 9:00-11:30am"
-location: Online (Zoom link in Canvas)
+term: Spring 2027
+time: "Tuesday && Thursday. Section 41862: 9:00-10:50am. Section 41864: 3:00-5:30pm"
+location: "Section 41862: Zoom, or asynchronous when indicated (link in Canvas). Section 41864: Art & Exhibition Hall 5226, or online when indicated"
 des: "/src/uic/art151/content/description.md"
 ---
 {# point to term material #}
-{% set calendar = calendar.uic.f26 %}
+{% set calendar = calendar.uic.s27 %}
 {% set grades = grading.uic %}
 
 {# course header #}
@@ -46,10 +46,27 @@ des: "/src/uic/art151/content/description.md"
 {% markdown snippet %}
 
 
+{% set snippet %}
+{% include  "./content/policies.md" %}
+{% endset %} 
+{% markdown snippet %}
+
 <h3>Projects</h3>
 
 {% set snippet %}
 {% include  "./content/projects.md" %}
+{% endset %} 
+{% markdown snippet %}
+{% set snippet %}
+{% include  "./content/project-1.md" %}
+{% endset %} 
+{% markdown snippet %}
+{% set snippet %}
+{% include  "./content/project-2.md" %}
+{% endset %} 
+{% markdown snippet %}
+{% set snippet %}
+{% include  "./content/project-3.md" %}
 {% endset %} 
 {% markdown snippet %}
 

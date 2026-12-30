@@ -269,6 +269,10 @@ module.exports = function (eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/assets/css/");
   eleventyConfig.addWatchTarget("src/assets/css/");
   eleventyConfig.addFilter("sortByName", sortByName);
+  // Orders week pages in the ART 151 menu.
+  eleventyConfig.addFilter("sortByWeek", (pages) =>
+    [...pages].sort((a, b) => (a.data.weekNum || 0) - (b.data.weekNum || 0))
+  );
   eleventyConfig.addPassthroughCopy("src/assets/img/");
   eleventyConfig.addPassthroughCopy("src/assets/p5img/");
 

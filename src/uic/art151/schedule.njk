@@ -1,23 +1,34 @@
 ---
-layout: schedule.njk
+layout: base.njk
+weekNum: 0
+title: Schedule
 weeks:
-  - Intro to coding, intro to p5.js
-  - Drawing to the HTML Canvas, Coordinates, Shape, Color
-  - Variables and For Loops 
-  - Interactivity and Conditional Statements
-  - Project 1 Prep - Assign Group Presentations Groups
-  - Project 1 Presentations & Critiques
-  - Group Project Prep 
-  - Group Project presentations & Transformations and Movement in Animation
-  - Functions 
-  - Project 2 Prep
-  - Project 2 Presentations & Critique
-  - Performing visuals intro, MIDI controller
-  - Arrays and Objects
-  - Project 3 work time / meetings 
-  - Final Project Presentations 
+  - "Asynchronous. Syllabus and p5.js setup // AI ethics module"
+  - "Lecture 1: Rules before computers. Coordinates, shape, color // Self-portrait studio"
+  - "Lecture 2: Generative art now. Variables and for loops // New Art City lab 1"
+  - "Nested loops and random() // New Art City lab 2"
+  - "Randomness as a choice: noise(), seeds, if/else // Project 1 work session and draft feedback"
+  - "Project 1 critique // Project 1 critique. Lecture 3: Who is the author?"
+  - "Animation loops // Polycam lab"
+  - "Transformations // saveGif() and moving images in New Art City"
+  - "Media: images, tint(), filter() // Sprite animation"
+  - "Lecture 4: Games and simulation. Interactivity // Project 2 work session and draft feedback"
+  - "(after spring break) Project 2 work day // Project 2 due and critique"
+  - "Project 2 critique. Introduce Project 3 // Lecture 5: Sound and music. Audacity lab 1"
+  - "Lecture 6: Bodies in virtual space // Audacity lab 2"
+  - "Project 3 work time and check-ins. Draft due // Test walk and feedback"
+  - "Project 3 due and critique // Project 3 critique and joint opening"
 ---
-{% set calendar = calendar.uic.f25 %}
+
+<div class="col-sm-6">
+<h1>schedule</h1>
+<p>Each week lists Tuesday // Thursday. Exact due dates are in Canvas.</p>
+{% for w in weeks %}
+<h4>Week {{ loop.index }}</h4>
+<p>{{ w }}</p>
+{% endfor %}
+
+{% set calendar = calendar.uic.s27 %}
 
 <h3>Important Dates</h3>
 <ul class="list-group">
@@ -25,3 +36,4 @@ weeks:
   <li class="list-group-item">{{d}}</li>
   {% endfor %}
 </ul>
+</div>
