@@ -62,6 +62,18 @@ des: "/src/uic/art151/content/description.md"
   {% endfor %}
 </ul>
 
+<h2>COURSE RULES</h2>
+{% set snippet %}
+{% include  "./content/course-rules.md" %}
+{% endset %}
+{% markdown snippet %}
+
+<h2>ONLINE LEARNING RULES</h2>
+{% set snippet %}
+{% include  "./content/online-rules.md" %}
+{% endset %}
+{% markdown snippet %}
+
 <h2>GRADING, ATTENDANCE, PRIVACY, AND ACCOMMODATION POLICIES</h2>
 
 <h3>Grading Breakdown</h3>
